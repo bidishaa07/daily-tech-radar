@@ -1,0 +1,17 @@
+{
+  "hacker_news_limit": 10,
+  "github_trending_limit": 10,
+  "github_trending_days_back": 7,
+  "tracked_releases": [
+    "python/cpython",
+    "nodejs/node",
+    "rust-lang/rust",
+    "vercel/next.js",
+    "vitejs/vite",
+    "astral-sh/uv",
+    "astral-sh/ruff",
+    "oven-sh/bun",
+    "tailwindlabs/tailwindcss",
+    "microsoft/typescript"
+  ]
+}

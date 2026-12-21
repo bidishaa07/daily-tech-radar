@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-21](archive/2026/2026-12-21.md)
 - **Days archived:** `1`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-21 11:09 UTC`
+- **Last updated:** `2026-12-21 11:16 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 88 | 12 | [HN](https://news.ycombinator.com/item?id=50988234) |
-| 2 | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 127 | 40 | [HN](https://news.ycombinator.com/item?id=50952351) |
-| 3 | [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) | 174 | 70 | [HN](https://news.ycombinator.com/item?id=50988103) |
-| 4 | [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 216 | 78 | [HN](https://news.ycombinator.com/item?id=50983461) |
-| 5 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | 608 | 1262 | [HN](https://news.ycombinator.com/item?id=50977627) |
-| 6 | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 346 | 348 | [HN](https://news.ycombinator.com/item?id=50982847) |
-| 7 | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 488 | 54 | [HN](https://news.ycombinator.com/item?id=50952276) |
-| 8 | [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 127 | 41 | [HN](https://news.ycombinator.com/item?id=50950956) |
-| 9 | [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | 83 | 22 | [HN](https://news.ycombinator.com/item?id=50984249) |
-| 10 | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) | 121 | 6 | [HN](https://news.ycombinator.com/item?id=50982646) |
+| 1 | [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/) | 97 | 15 | [HN](https://news.ycombinator.com/item?id=50988234) |
+| 2 | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | 133 | 41 | [HN](https://news.ycombinator.com/item?id=50952351) |
+| 3 | [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) | 190 | 79 | [HN](https://news.ycombinator.com/item?id=50988103) |
+| 4 | [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens) | 218 | 80 | [HN](https://news.ycombinator.com/item?id=50983461) |
+| 5 | [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) | 613 | 1267 | [HN](https://news.ycombinator.com/item?id=50977627) |
+| 6 | [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | 347 | 353 | [HN](https://news.ycombinator.com/item?id=50982847) |
+| 7 | [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) | 493 | 54 | [HN](https://news.ycombinator.com/item?id=50952276) |
+| 8 | [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor) | 130 | 42 | [HN](https://news.ycombinator.com/item?id=50950956) |
+| 9 | [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/) | 84 | 23 | [HN](https://news.ycombinator.com/item?id=50984249) |
+| 10 | [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) | 122 | 6 | [HN](https://news.ycombinator.com/item?id=50982646) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 37,415 | 6,310 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… |
-| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 27,768 | 2,177 | No description provided. |
-| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 17,298 | 440 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 8,532 | 1,055 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
-| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 5,850 | 875 | Open-source 3D character editor for body and face sculpting, strand-based hair grooming,… |
-| 6 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 4,727 | 512 | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 m… |
-| 7 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,625 | 230 | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
-| 8 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,454 | 292 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | 37,425 | 6,314 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent f… |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 27,788 | 2,180 | No description provided. |
+| 3 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 17,325 | 440 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 8,544 | 1,056 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
+| 5 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | 5,857 | 875 | Open-source 3D character editor for body and face sculpting, strand-based hair grooming,… |
+| 6 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | 4,730 | 512 | Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 m… |
+| 7 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,628 | 230 | 3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies. |
+| 8 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,456 | 292 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
 | 9 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,166 | 237 | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual file… |
-| 10 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 1,996 | 330 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade… |
+| 10 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 2,017 | 334 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade… |
 
 ## Tracked Developer Tool Releases
 

@@ -99,80 +99,80 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "language": "Python",
-      "stars": 37425,
-      "forks": 6314
+      "stars": 37801,
+      "forks": 6375
     },
     {
       "full_name": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "description": "No description provided.",
       "language": "Rust",
-      "stars": 27788,
-      "forks": 2180
+      "stars": 28303,
+      "forks": 2251
     },
     {
       "full_name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "Unknown",
-      "stars": 17325,
-      "forks": 440
+      "stars": 18186,
+      "forks": 463
     },
     {
       "full_name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stars": 8544,
-      "forks": 1056
+      "stars": 8816,
+      "forks": 1088
     },
     {
       "full_name": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "language": "JavaScript",
-      "stars": 5857,
-      "forks": 875
+      "stars": 5987,
+      "forks": 886
     },
     {
       "full_name": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
       "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
-      "stars": 4730,
-      "forks": 512
+      "stars": 4805,
+      "forks": 519
     },
     {
       "full_name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
       "language": "Python",
-      "stars": 2628,
-      "forks": 230
+      "stars": 2675,
+      "forks": 235
     },
     {
       "full_name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stars": 2456,
-      "forks": 292
-    },
-    {
-      "full_name": "emberian/swarmholler",
-      "url": "https://github.com/emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "language": "Python",
-      "stars": 2166,
-      "forks": 237
+      "stars": 2463,
+      "forks": 295
     },
     {
       "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "language": "C++",
-      "stars": 2017,
-      "forks": 334
+      "stars": 2299,
+      "forks": 371
+    },
+    {
+      "full_name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "stars": 2213,
+      "forks": 241
     }
   ],
   "releases": [

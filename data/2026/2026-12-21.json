@@ -1,96 +1,96 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21 14:26 UTC",
+  "generated_at": "2026-12-21 22:05 UTC",
   "hacker_news": [
     {
-      "id": 50989948,
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "hn_url": "https://news.ycombinator.com/item?id=50989948",
-      "score": 66,
-      "comments": 19,
-      "by": "frostbyte7"
+      "id": 50995718,
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "hn_url": "https://news.ycombinator.com/item?id=50995718",
+      "score": 688,
+      "comments": 646,
+      "by": "_hmj"
     },
     {
-      "id": 50988234,
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "hn_url": "https://news.ycombinator.com/item?id=50988234",
-      "score": 236,
+      "id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn_url": "https://news.ycombinator.com/item?id=50997088",
+      "score": 217,
+      "comments": 61,
+      "by": "davidyli"
+    },
+    {
+      "id": 50997451,
+      "title": "Starship Flight 16",
+      "url": "https://www.spacex.com/launches/starship-flight-16",
+      "hn_url": "https://news.ycombinator.com/item?id=50997451",
+      "score": 91,
+      "comments": 25,
+      "by": "runningmike"
+    },
+    {
+      "id": 50993391,
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "hn_url": "https://news.ycombinator.com/item?id=50993391",
+      "score": 562,
+      "comments": 167,
+      "by": "warthog"
+    },
+    {
+      "id": 50997270,
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "url": "https://www.cgd.pt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50997270",
+      "score": 58,
+      "comments": 16,
+      "by": "pranshuchittora"
+    },
+    {
+      "id": 50994007,
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994007",
+      "score": 265,
+      "comments": 94,
+      "by": "xnx"
+    },
+    {
+      "id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "score": 78,
+      "comments": 8,
+      "by": "MonLiH"
+    },
+    {
+      "id": 50995231,
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "hn_url": "https://news.ycombinator.com/item?id=50995231",
+      "score": 75,
+      "comments": 39,
+      "by": "antimora"
+    },
+    {
+      "id": 50994244,
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "hn_url": "https://news.ycombinator.com/item?id=50994244",
+      "score": 548,
+      "comments": 295,
+      "by": "seizethecheese"
+    },
+    {
+      "id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "score": 232,
       "comments": 73,
-      "by": "robin_reala"
-    },
-    {
-      "id": 50989370,
-      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
-      "url": "https://actionmeshv2.rsabathier.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50989370",
-      "score": 68,
-      "comments": 11,
-      "by": "lnyan"
-    },
-    {
-      "id": 50988103,
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "hn_url": "https://news.ycombinator.com/item?id=50988103",
-      "score": 742,
-      "comments": 307,
-      "by": "matthieu_bl"
-    },
-    {
-      "id": 50990681,
-      "title": "OpenAI Voyager announced",
-      "url": "https://openai.com/index/voyager/",
-      "hn_url": "https://news.ycombinator.com/item?id=50990681",
-      "score": 20,
-      "comments": 7,
-      "by": "thm"
-    },
-    {
-      "id": 50952351,
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "hn_url": "https://news.ycombinator.com/item?id=50952351",
-      "score": 237,
-      "comments": 90,
-      "by": "jgrodziski"
-    },
-    {
-      "id": 50989599,
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50989599",
-      "score": 130,
-      "comments": 53,
-      "by": "ndr"
-    },
-    {
-      "id": 50959387,
-      "title": "Good Rag: Typography details and meticulous typesetting",
-      "url": "https://goodrag.design/",
-      "hn_url": "https://news.ycombinator.com/item?id=50959387",
-      "score": 45,
-      "comments": 20,
-      "by": "hn-aarvin"
-    },
-    {
-      "id": 50980673,
-      "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
-      "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
-      "hn_url": "https://news.ycombinator.com/item?id=50980673",
-      "score": 7,
-      "comments": 1,
-      "by": "NaOH"
-    },
-    {
-      "id": 50977627,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "hn_url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 681,
-      "comments": 1399,
-      "by": "csomar"
+      "by": "acossta"
     }
   ],
   "github_rising": [

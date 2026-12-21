@@ -97,6 +97,13 @@ class RadarTests(unittest.TestCase):
         self.assertIn("**New releases today:** `1`", readme)
         self.assertIn("[2026-12-21](archive/2026/2026-12-21.md)", readme)
 
+    def test_parse_args_source_option(self):
+        args = radar.parse_args(["--source", "hn", "--dry-run"])
+        self.assertEqual(args.source, "hn")
+        self.assertTrue(args.dry_run)
+        default_args = radar.parse_args([])
+        self.assertEqual(default_args.source, "all")
+
 
 if __name__ == "__main__":
     unittest.main()

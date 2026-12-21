@@ -358,35 +358,155 @@ def build_snapshot(config: dict[str, Any], target_date: dt.date) -> dict[str, An
     }
 
 
-def write_outputs(snapshot: dict[str, Any]) -> tuple[Path, Path, Path]:
+def snapshot_path_for(target_date: dt.date) -> Path:
+    date_str = target_date.isoformat()
+    return DATA_DIR / date_str[:4] / f"{date_str}.json"
+
+
+def load_or_init_snapshot(target_date: dt.date) -> dict[str, Any]:
+    path = snapshot_path_for(target_date)
+    if path.exists():
+        try:
+            with path.open("r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, dict):
+                data.setdefault("hacker_news", [])
+                data.setdefault("github_rising", [])
+                data.setdefault("releases", [])
+                data.setdefault("errors", [])
+                data["date"] = target_date.isoformat()
+                return data
+        except Exception:
+            pass
+    return {
+        "date": target_date.isoformat(),
+        "generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "hacker_news": [],
+        "github_rising": [],
+        "releases": [],
+        "errors": [],
+    }
+
+
+def save_snapshot_json(snapshot: dict[str, Any]) -> Path:
     date_str = snapshot["date"]
-    year = date_str[:4]
-
-    json_path = DATA_DIR / year / f"{date_str}.json"
-    md_path = ARCHIVE_DIR / year / f"{date_str}.md"
-
+    json_path = DATA_DIR / date_str[:4] / f"{date_str}.json"
     json_path.parent.mkdir(parents=True, exist_ok=True)
-    md_path.parent.mkdir(parents=True, exist_ok=True)
-
     with json_path.open("w", encoding="utf-8") as f:
         json.dump(snapshot, f, indent=2, ensure_ascii=False)
         f.write("\n")
+    return json_path
 
+
+def write_archive_markdown(snapshot: dict[str, Any]) -> Path:
+    date_str = snapshot["date"]
+    md_path = ARCHIVE_DIR / date_str[:4] / f"{date_str}.md"
+    md_path.parent.mkdir(parents=True, exist_ok=True)
     with md_path.open("w", encoding="utf-8") as f:
         f.write(render_daily_markdown(snapshot))
+    return md_path
 
+
+def write_readme_file(snapshot: dict[str, Any]) -> Path:
     archive_entries = list_archive_entries(limit=30)
     total_days = count_total_archives()
     readme_content = render_readme(snapshot, archive_entries, total_days)
     with README_PATH.open("w", encoding="utf-8") as f:
         f.write(readme_content)
+    return README_PATH
 
-    return json_path, md_path, README_PATH
+
+def write_outputs(snapshot: dict[str, Any]) -> tuple[Path, Path, Path]:
+    json_path = save_snapshot_json(snapshot)
+    md_path = write_archive_markdown(snapshot)
+    readme_path = write_readme_file(snapshot)
+    return json_path, md_path, readme_path
+
+
+def run_source(source: str, config: dict[str, Any], target_date: dt.date, dry_run: bool = False) -> int:
+    date_str = target_date.isoformat()
+    now_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    snapshot = load_or_init_snapshot(target_date)
+
+    if source == "hn":
+        stories = fetch_hacker_news(limit=int(config.get("hacker_news_limit", 10)))
+        if not stories:
+            print("Error: no Hacker News stories fetched.", file=sys.stderr)
+            return 1
+        snapshot["hacker_news"] = stories
+        snapshot["generated_at"] = now_utc
+        if dry_run:
+            print(f"[dry-run] hn {date_str}: {len(stories)} stories")
+            return 0
+        path = save_snapshot_json(snapshot)
+        print(f"Updated {path.relative_to(ROOT)} (hn: {len(stories)} stories)")
+        return 0
+
+    if source == "repos":
+        repos = fetch_github_rising(
+            limit=int(config.get("github_trending_limit", 10)),
+            days_back=int(config.get("github_trending_days_back", 7)),
+            today=target_date,
+        )
+        if not repos:
+            print("Error: no rising GitHub repos fetched.", file=sys.stderr)
+            return 1
+        snapshot["github_rising"] = repos
+        snapshot["generated_at"] = now_utc
+        if dry_run:
+            print(f"[dry-run] repos {date_str}: {len(repos)} repos")
+            return 0
+        path = save_snapshot_json(snapshot)
+        print(f"Updated {path.relative_to(ROOT)} (repos: {len(repos)} repos)")
+        return 0
+
+    if source == "releases":
+        raw_releases = fetch_releases(list(config.get("tracked_releases", [])))
+        if not raw_releases:
+            print("Error: no releases fetched.", file=sys.stderr)
+            return 1
+        previous = load_previous_snapshot(date_str)
+        releases = mark_new_releases(raw_releases, previous)
+        if snapshot.get("releases") == releases:
+            print("No release changes detected.")
+            return 0
+        snapshot["releases"] = releases
+        snapshot["generated_at"] = now_utc
+        if dry_run:
+            print(f"[dry-run] releases {date_str}: {len(releases)} releases")
+            return 0
+        path = save_snapshot_json(snapshot)
+        print(f"Updated {path.relative_to(ROOT)} (releases: {len(releases)} releases)")
+        return 0
+
+    if source == "archive":
+        if dry_run:
+            print(f"[dry-run] archive {date_str}")
+            return 0
+        md_path = write_archive_markdown(snapshot)
+        print(f"Wrote {md_path.relative_to(ROOT)}")
+        return 0
+
+    if source == "readme":
+        if dry_run:
+            print(f"[dry-run] readme {date_str}")
+            return 0
+        readme_path = write_readme_file(snapshot)
+        print(f"Updated {readme_path.relative_to(ROOT)}")
+        return 0
+
+    raise ValueError(f"Unsupported source: {source}")
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Generate the daily Tech & Dev Radar digest.")
     parser.add_argument("--date", help="Override snapshot date (YYYY-MM-DD, UTC).")
+    parser.add_argument(
+        "--source",
+        choices=["all", "hn", "repos", "releases", "archive", "readme"],
+        default="all",
+        help="Run a single collector/render stage (default: all).",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Fetch and print summary without writing files.")
     return parser.parse_args(argv)
 
@@ -399,6 +519,14 @@ def main(argv: list[str] | None = None) -> int:
         else dt.datetime.now(dt.timezone.utc).date()
     )
     config = load_config()
+
+    if args.source != "all":
+        try:
+            return run_source(args.source, config, target_date, dry_run=args.dry_run)
+        except Exception as exc:
+            print(f"Error running source '{args.source}': {exc}", file=sys.stderr)
+            return 1
+
     snapshot = build_snapshot(config, target_date)
 
     has_data = any(

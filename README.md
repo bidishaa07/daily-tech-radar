@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-22](archive/2026/2026-12-22.md)
 - **Days archived:** `2`
 - **New releases today:** `1`
-- **Last updated:** `2026-12-22 11:39 UTC`
+- **Last updated:** `2026-12-22 16:00 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 740 | 191 | [HN](https://news.ycombinator.com/item?id=51002442) |
-| 2 | ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) | 2221 | 641 | [HN](https://news.ycombinator.com/item?id=50999227) |
-| 3 | [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) | 274 | 110 | [HN](https://news.ycombinator.com/item?id=51004044) |
-| 4 | [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) | 757 | 337 | [HN](https://news.ycombinator.com/item?id=51000839) |
-| 5 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | 434 | 221 | [HN](https://news.ycombinator.com/item?id=51002896) |
-| 6 | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | 653 | 129 | [HN](https://news.ycombinator.com/item?id=51000756) |
-| 7 | [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) | 457 | 113 | [HN](https://news.ycombinator.com/item?id=51002983) |
-| 8 | [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 1196 | 1291 | [HN](https://news.ycombinator.com/item?id=50995718) |
-| 9 | [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) | 502 | 79 | [HN](https://news.ycombinator.com/item?id=50999634) |
-| 10 | [Simulated Violin](https://www.virtu.is/p/simulated-violin) | 18 | 3 | [HN](https://news.ycombinator.com/item?id=50988579) |
+| 1 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) | 309 | 186 | [HN](https://news.ycombinator.com/item?id=51006486) |
+| 2 | [Endometriosis: A Cancer-Like Phenomenon](https://www.intechopen.com/chapters/1241764) | 196 | 38 | [HN](https://news.ycombinator.com/item?id=51006911) |
+| 3 | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1308 | 377 | [HN](https://news.ycombinator.com/item?id=51002442) |
+| 4 | [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) | 234 | 116 | [HN](https://news.ycombinator.com/item?id=51005157) |
+| 5 | ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) | 2576 | 706 | [HN](https://news.ycombinator.com/item?id=50999227) |
+| 6 | [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) | 918 | 399 | [HN](https://news.ycombinator.com/item?id=51004044) |
+| 7 | [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/) | 39 | 5 | [HN](https://news.ycombinator.com/item?id=50975459) |
+| 8 | [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) | 1010 | 495 | [HN](https://news.ycombinator.com/item?id=51000839) |
+| 9 | [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) | 998 | 258 | [HN](https://news.ycombinator.com/item?id=51002983) |
+| 10 | [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | 804 | 152 | [HN](https://news.ycombinator.com/item?id=51000756) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 30,798 | 2,520 | No description provided. |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 21,023 | 566 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,178 | 1,296 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,144 | 477 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade… |
-| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,934 | 257 | 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on… |
-| 6 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,578 | 304 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 7 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,351 | 260 | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual file… |
-| 8 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,228 | 3 | Anime AI image & video generator: create anime characters, chat with them and get anime-s… |
-| 9 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,020 | 342 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
-| 10 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | 1,915 | 144 | Film a place on your phone, get it back in Blender at real size. An agent skill that meas… |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,130 | 2,552 | No description provided. |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 21,487 | 588 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,354 | 1,327 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
+| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,232 | 485 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade… |
+| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 2,969 | 260 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
+| 6 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,604 | 307 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 7 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,378 | 263 | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual file… |
+| 8 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,232 | 5 | Anime AI image & video generator: create anime characters, chat with them and get anime-s… |
+| 9 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,031 | 349 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 10 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | 1,942 | 146 | Film a place on your phone, get it back in Blender at real size. An agent skill that meas… |
 
 ## Tracked Developer Tool Releases
 

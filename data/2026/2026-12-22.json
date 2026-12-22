@@ -99,63 +99,71 @@
       "url": "https://github.com/anthropics/rattle",
       "description": "No description provided.",
       "language": "Rust",
-      "stars": 31130,
-      "forks": 2552
+      "stars": 31321,
+      "forks": 2576
     },
     {
       "full_name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "Unknown",
-      "stars": 21487,
-      "forks": 588
+      "stars": 21705,
+      "forks": 599
     },
     {
       "full_name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stars": 10354,
-      "forks": 1327
+      "stars": 10463,
+      "forks": 1339
     },
     {
       "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "language": "C++",
-      "stars": 3232,
-      "forks": 485
+      "stars": 3264,
+      "forks": 490
     },
     {
       "full_name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "language": "Python",
-      "stars": 2969,
-      "forks": 260
+      "stars": 3008,
+      "forks": 264
     },
     {
       "full_name": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "language": "JavaScript",
-      "stars": 2604,
-      "forks": 307
+      "stars": 2619,
+      "forks": 309
     },
     {
       "full_name": "emberian/swarmholler",
       "url": "https://github.com/emberian/swarmholler",
       "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "language": "Python",
-      "stars": 2378,
-      "forks": 263
+      "stars": 2400,
+      "forks": 268
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "No description provided.",
+      "language": "Swift",
+      "stars": 2388,
+      "forks": 277
     },
     {
       "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "language": "Python",
-      "stars": 2232,
+      "stars": 2233,
       "forks": 5
     },
     {
@@ -163,16 +171,8 @@
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "language": "Python",
-      "stars": 2031,
+      "stars": 2033,
       "forks": 349
-    },
-    {
-      "full_name": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "language": "Python",
-      "stars": 1942,
-      "forks": 146
     }
   ],
   "releases": [

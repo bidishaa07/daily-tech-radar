@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 00:30 UTC",
+  "hacker_news": [
+    {
+      "id": 51012156,
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "hn_url": "https://news.ycombinator.com/item?id=51012156",
+      "score": 901,
+      "comments": 501,
+      "by": "iamronaldo"
+    },
+    {
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012951",
+      "score": 320,
+      "comments": 135,
+      "by": "Seattle3503"
+    },
+    {
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "score": 1259,
+      "comments": 256,
+      "by": "notfried"
+    },
+    {
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "hn_url": "https://news.ycombinator.com/item?id=51008888",
+      "score": 382,
+      "comments": 45,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hn_url": "https://news.ycombinator.com/item?id=51011848",
+      "score": 336,
+      "comments": 124,
+      "by": "colingauvin"
+    },
+    {
+      "id": 51014479,
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "hn_url": "https://news.ycombinator.com/item?id=51014479",
+      "score": 105,
+      "comments": 26,
+      "by": "perks_12"
+    },
+    {
+      "id": 50998293,
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "hn_url": "https://news.ycombinator.com/item?id=50998293",
+      "score": 257,
+      "comments": 53,
+      "by": "hn_acker"
+    },
+    {
+      "id": 51013015,
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "hn_url": "https://news.ycombinator.com/item?id=51013015",
+      "score": 278,
+      "comments": 136,
+      "by": "closetheloopdev"
+    },
+    {
+      "id": 51015197,
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51015197",
+      "score": 52,
+      "comments": 12,
+      "by": "ENadyr"
+    },
+    {
+      "id": 51012173,
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "hn_url": "https://news.ycombinator.com/item?id=51012173",
+      "score": 207,
+      "comments": 75,
+      "by": "xnx"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

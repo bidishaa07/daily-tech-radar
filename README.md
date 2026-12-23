@@ -2,10 +2,10 @@
 
 An automated daily digest that curates top **Hacker News** stories, **rising GitHub repositories**, and **latest releases** from major developer tools into a searchable Markdown & JSON archive.
 
-- **Latest issue:** [2026-12-22](archive/2026/2026-12-22.md)
-- **Days archived:** `2`
-- **New releases today:** `1`
-- **Last updated:** `2026-12-22 19:21 UTC`
+- **Latest issue:** [2026-12-23](archive/2026/2026-12-23.md)
+- **Days archived:** `3`
+- **New releases today:** `0`
+- **Last updated:** `2026-12-23 00:31 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | 765 | 152 | [HN](https://news.ycombinator.com/item?id=51008586) |
-| 2 | [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) | 168 | 64 | [HN](https://news.ycombinator.com/item?id=51010508) |
-| 3 | [Cyberattack Forces Japan's Suntory to Halt Alcohol, Food Shipments](https://japannews.yomiuri.co.jp/business/companies/20261211-363556/) | 59 | 14 | [HN](https://news.ycombinator.com/item?id=51010736) |
-| 4 | [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) | 119 | 70 | [HN](https://news.ycombinator.com/item?id=51010756) |
-| 5 | [Endometriosis: A cancer-like phenomenon](https://www.intechopen.com/chapters/1241764) | 393 | 111 | [HN](https://news.ycombinator.com/item?id=51006911) |
-| 6 | [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) | 1549 | 469 | [HN](https://news.ycombinator.com/item?id=51002442) |
-| 7 | [Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/) | 372 | 200 | [HN](https://news.ycombinator.com/item?id=51005157) |
-| 8 | [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) | 412 | 202 | [HN](https://news.ycombinator.com/item?id=51009951) |
-| 9 | [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) | 555 | 438 | [HN](https://news.ycombinator.com/item?id=51006486) |
-| 10 | [You probably want to train your own decision model](https://www.gradiated.com/library/train-your-own-decision-model/) | 51 | 5 | [HN](https://news.ycombinator.com/item?id=51009503) |
+| 1 | [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) | 901 | 501 | [HN](https://news.ycombinator.com/item?id=51012156) |
+| 2 | [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) | 320 | 135 | [HN](https://news.ycombinator.com/item?id=51012951) |
+| 3 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | 1259 | 256 | [HN](https://news.ycombinator.com/item?id=51008586) |
+| 4 | [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) | 382 | 45 | [HN](https://news.ycombinator.com/item?id=51008888) |
+| 5 | [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) | 336 | 124 | [HN](https://news.ycombinator.com/item?id=51011848) |
+| 6 | [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) | 105 | 26 | [HN](https://news.ycombinator.com/item?id=51014479) |
+| 7 | [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) | 257 | 53 | [HN](https://news.ycombinator.com/item?id=50998293) |
+| 8 | [The Blood programming language](https://github.com/anomalyco/blood) | 278 | 136 | [HN](https://news.ycombinator.com/item?id=51013015) |
+| 9 | [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/) | 52 | 12 | [HN](https://news.ycombinator.com/item?id=51015197) |
+| 10 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | 207 | 75 | [HN](https://news.ycombinator.com/item?id=51012173) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,321 | 2,576 | No description provided. |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 21,705 | 599 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,463 | 1,339 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
-| 4 | [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | C++ | 3,264 | 490 | Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade… |
-| 5 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,008 | 264 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
-| 6 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | 2,619 | 309 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 7 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | Python | 2,400 | 268 | Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual file… |
-| 8 | [21ar/open-ui](https://github.com/21ar/open-ui) | Swift | 2,388 | 277 | No description provided. |
-| 9 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,233 | 5 | Anime AI image & video generator: create anime characters, chat with them and get anime-s… |
-| 10 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,033 | 349 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | 31,508 | 2,595 | No description provided. |
+| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 21,997 | 609 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | 10,591 | 1,360 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defi… |
+| 4 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,052 | 271 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
+| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | Swift | 2,691 | 306 | No description provided. |
+| 6 | [julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator) | Python | 2,234 | 5 | Anime AI image & video generator: create anime characters, chat with them and get anime-s… |
+| 7 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,040 | 349 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 8 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,732 | 459 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
+| 9 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | PowerShell | 1,538 | 87 | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md… |
+| 10 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | Unknown | 1,447 | 2 | Best AI For Generating Images And Videos For Free. Realistic results, fast generation, an… |
 
 ## Tracked Developer Tool Releases
 
@@ -46,7 +46,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 | [nodejs/node](https://github.com/nodejs/node) | [v27.0.0-alpha.0.4.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0) | 2026-12-17 | `Latest` |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | [1.100.1](https://github.com/rust-lang/rust/releases/tag/1.100.1) | 2026-11-27 | `Latest` |
 | [vercel/next.js](https://github.com/vercel/next.js) | [v16.5.3](https://github.com/vercel/next.js/releases/tag/v16.5.3) | 2026-12-17 | `Latest` |
-| [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.5](https://github.com/vitejs/vite/releases/tag/v8.4.5) | 2026-12-21 | `NEW` |
+| [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.5](https://github.com/vitejs/vite/releases/tag/v8.4.5) | 2026-12-21 | `Latest` |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) | 2026-12-17 | `Latest` |
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | [0.17.8](https://github.com/astral-sh/ruff/releases/tag/0.17.8) | 2026-12-17 | `Latest` |
 | [oven-sh/bun](https://github.com/oven-sh/bun) | [bun-v1.5.0](https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0) | 2026-12-18 | `Latest` |
@@ -59,6 +59,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | Date | HN Stories | Rising Repos | New Releases | Data |
 |---|---:|---:|---:|---|
+| [2026-12-23](archive/2026/2026-12-23.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-23.json) |
 | [2026-12-22](archive/2026/2026-12-22.md) | 10 | 10 | 1 | [JSON](data/2026/2026-12-22.json) |
 | [2026-12-21](archive/2026/2026-12-21.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-21.json) |
 

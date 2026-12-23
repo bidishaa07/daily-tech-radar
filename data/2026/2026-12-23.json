@@ -99,47 +99,47 @@
       "url": "https://github.com/anthropics/rattle",
       "description": "No description provided.",
       "language": "Rust",
-      "stars": 31508,
-      "forks": 2595
+      "stars": 31866,
+      "forks": 2641
     },
     {
       "full_name": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "Unknown",
-      "stars": 21997,
-      "forks": 609
+      "stars": 22669,
+      "forks": 630
     },
     {
       "full_name": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "language": "C",
-      "stars": 10591,
-      "forks": 1360
+      "stars": 10755,
+      "forks": 1392
     },
     {
       "full_name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
       "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "language": "Python",
-      "stars": 3052,
-      "forks": 271
+      "stars": 3263,
+      "forks": 283
     },
     {
       "full_name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "description": "No description provided.",
-      "language": "Swift",
-      "stars": 2691,
-      "forks": 306
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "stars": 3022,
+      "forks": 340
     },
     {
       "full_name": "julianpatrick73/Anime-AI-Image-Video-Generator",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "language": "Python",
-      "stars": 2234,
+      "stars": 2239,
       "forks": 5
     },
     {
@@ -147,32 +147,32 @@
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "language": "Python",
-      "stars": 2040,
-      "forks": 349
+      "stars": 2067,
+      "forks": 355
     },
     {
       "full_name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stars": 1732,
-      "forks": 459
+      "stars": 1744,
+      "forks": 463
     },
     {
       "full_name": "51bodila/101-percent-of-astra-6.3",
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "language": "PowerShell",
-      "stars": 1538,
-      "forks": 87
+      "stars": 1550,
+      "forks": 90
     },
     {
-      "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
-      "language": "Unknown",
-      "stars": 1447,
-      "forks": 2
+      "full_name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "stars": 1398,
+      "forks": 192
     }
   ],
   "releases": [

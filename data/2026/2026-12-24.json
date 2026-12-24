@@ -93,7 +93,88 @@
       "by": "yawnxyz"
     }
   ],
-  "github_rising": [],
+  "github_rising": [
+    {
+      "full_name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": "Unknown",
+      "stars": 23644,
+      "forks": 662
+    },
+    {
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "stars": 3766,
+      "forks": 400
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "language": "Python",
+      "stars": 3579,
+      "forks": 321
+    },
+    {
+      "full_name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "stars": 2165,
+      "forks": 124
+    },
+    {
+      "full_name": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "stars": 2100,
+      "forks": 359
+    },
+    {
+      "full_name": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "stars": 1777,
+      "forks": 470
+    },
+    {
+      "full_name": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "stars": 1480,
+      "forks": 203
+    },
+    {
+      "full_name": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "language": "C",
+      "stars": 1095,
+      "forks": 214
+    },
+    {
+      "full_name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "language": "Rust",
+      "stars": 1006,
+      "forks": 155
+    },
+    {
+      "full_name": "soci-art/3uFPSync-iOS",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "language": "Swift",
+      "stars": 978,
+      "forks": 118
+    }
+  ],
   "releases": [],
   "errors": []
 }

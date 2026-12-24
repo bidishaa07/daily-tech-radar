@@ -1,96 +1,96 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24 06:08 UTC",
+  "generated_at": "2026-12-24 13:56 UTC",
   "hacker_news": [
     {
-      "id": 51032133,
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "hn_url": "https://news.ycombinator.com/item?id=51032133",
-      "score": 295,
-      "comments": 292,
-      "by": "frabjoused"
+      "id": 51036197,
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "hn_url": "https://news.ycombinator.com/item?id=51036197",
+      "score": 458,
+      "comments": 193,
+      "by": "Vinnl"
     },
     {
-      "id": 50999769,
-      "title": "We are entering the software singularity",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50999769",
-      "score": 580,
-      "comments": 853,
-      "by": "carnevalem"
+      "id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "score": 320,
+      "comments": 199,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51036267,
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "hn_url": "https://news.ycombinator.com/item?id=51036267",
+      "score": 281,
+      "comments": 46,
+      "by": "dkams"
+    },
+    {
+      "id": 51033885,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51033885",
+      "score": 486,
+      "comments": 227,
+      "by": "thrtythreeforty"
+    },
+    {
+      "id": 51034783,
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "hn_url": "https://news.ycombinator.com/item?id=51034783",
+      "score": 129,
+      "comments": 45,
+      "by": "mnkypete"
+    },
+    {
+      "id": 51035653,
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035653",
+      "score": 76,
+      "comments": 38,
+      "by": "giuliomagnifico"
     },
     {
       "id": 51025885,
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
       "hn_url": "https://news.ycombinator.com/item?id=51025885",
-      "score": 1008,
-      "comments": 140,
+      "score": 1194,
+      "comments": 157,
       "by": "samwho"
     },
     {
-      "id": 51010247,
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "hn_url": "https://news.ycombinator.com/item?id=51010247",
-      "score": 81,
-      "comments": 46,
-      "by": "rbanffy"
-    },
-    {
-      "id": 51030851,
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "hn_url": "https://news.ycombinator.com/item?id=51030851",
-      "score": 225,
+      "id": 51036098,
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "hn_url": "https://news.ycombinator.com/item?id=51036098",
+      "score": 174,
       "comments": 78,
-      "by": "gmays"
+      "by": "jacquesm"
     },
     {
-      "id": 51030873,
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "hn_url": "https://news.ycombinator.com/item?id=51030873",
-      "score": 360,
-      "comments": 197,
-      "by": "seizethecheese"
+      "id": 51036136,
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "hn_url": "https://news.ycombinator.com/item?id=51036136",
+      "score": 57,
+      "comments": 8,
+      "by": "jeroenhd"
     },
     {
-      "id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "score": 395,
-      "comments": 184,
-      "by": "hubraumhugo"
-    },
-    {
-      "id": 51029028,
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "hn_url": "https://news.ycombinator.com/item?id=51029028",
-      "score": 171,
-      "comments": 97,
-      "by": "pavel_lishin"
-    },
-    {
-      "id": 51016384,
-      "title": "ChromaType: Syntax Highlighting Baked into the Font",
-      "url": "https://paulirish.github.io/chromatype/",
-      "hn_url": "https://news.ycombinator.com/item?id=51016384",
-      "score": 16,
-      "comments": 2,
-      "by": "paulirish"
-    },
-    {
-      "id": 51033607,
-      "title": "OpenAI just banned Codex from composing music through code",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "hn_url": "https://news.ycombinator.com/item?id=51033607",
-      "score": 25,
-      "comments": 10,
-      "by": "yawnxyz"
+      "id": 51035998,
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "hn_url": "https://news.ycombinator.com/item?id=51035998",
+      "score": 70,
+      "comments": 38,
+      "by": "mektrik"
     }
   ],
   "github_rising": [

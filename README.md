@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-24](archive/2026/2026-12-24.md)
 - **Days archived:** `4`
 - **New releases today:** `1`
-- **Last updated:** `2026-12-24 06:08 UTC`
+- **Last updated:** `2026-12-24 13:56 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | 295 | 292 | [HN](https://news.ycombinator.com/item?id=51032133) |
-| 2 | [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) | 580 | 853 | [HN](https://news.ycombinator.com/item?id=50999769) |
-| 3 | [Shellvetica](https://eieio.games/shellvetica/) | 1008 | 140 | [HN](https://news.ycombinator.com/item?id=51025885) |
-| 4 | [The PalmPilot was a software wonderland–no app store required](https://www.fastcompany.com/91648185/palmpilot-apps) | 81 | 46 | [HN](https://news.ycombinator.com/item?id=51010247) |
-| 5 | [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus) | 225 | 78 | [HN](https://news.ycombinator.com/item?id=51030851) |
-| 6 | [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/) | 360 | 197 | [HN](https://news.ycombinator.com/item?id=51030873) |
-| 7 | [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) | 395 | 184 | [HN](https://news.ycombinator.com/item?id=51026332) |
-| 8 | [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) | 171 | 97 | [HN](https://news.ycombinator.com/item?id=51029028) |
-| 9 | [ChromaType: Syntax Highlighting Baked into the Font](https://paulirish.github.io/chromatype/) | 16 | 2 | [HN](https://news.ycombinator.com/item?id=51016384) |
-| 10 | [OpenAI just banned Codex from composing music through code](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) | 25 | 10 | [HN](https://news.ycombinator.com/item?id=51033607) |
+| 1 | [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) | 458 | 193 | [HN](https://news.ycombinator.com/item?id=51036197) |
+| 2 | [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) | 320 | 199 | [HN](https://news.ycombinator.com/item?id=51036170) |
+| 3 | [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) | 281 | 46 | [HN](https://news.ycombinator.com/item?id=51036267) |
+| 4 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | 486 | 227 | [HN](https://news.ycombinator.com/item?id=51033885) |
+| 5 | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) | 129 | 45 | [HN](https://news.ycombinator.com/item?id=51034783) |
+| 6 | [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) | 76 | 38 | [HN](https://news.ycombinator.com/item?id=51035653) |
+| 7 | [Shellvetica](https://eieio.games/shellvetica/) | 1194 | 157 | [HN](https://news.ycombinator.com/item?id=51025885) |
+| 8 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 174 | 78 | [HN](https://news.ycombinator.com/item?id=51036098) |
+| 9 | [Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden) | 57 | 8 | [HN](https://news.ycombinator.com/item?id=51036136) |
+| 10 | [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall) | 70 | 38 | [HN](https://news.ycombinator.com/item?id=51035998) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 23,644 | 662 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 3,766 | 400 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,579 | 321 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
-| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,165 | 124 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
-| 5 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,100 | 359 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
-| 6 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,777 | 470 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
-| 7 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,480 | 203 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
-| 8 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | 1,095 | 214 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM… |
-| 9 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Rust | 1,006 | 155 | Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to Ch… |
-| 10 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | Swift | 978 | 118 | 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync w… |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 23,914 | 670 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,013 | 414 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
+| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,727 | 332 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
+| 4 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,521 | 2 | ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-H… |
+| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,446 | 147 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
+| 6 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,131 | 365 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,790 | 470 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
+| 8 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,539 | 15 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
+| 9 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,506 | 206 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
+| 10 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | Unknown | 1,482 | 2 | Completely uncensored AI image & video generator for adults (18+) with natural voice and… |
 
 ## Tracked Developer Tool Releases
 

@@ -4,8 +4,8 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 - **Latest issue:** [2026-12-24](archive/2026/2026-12-24.md)
 - **Days archived:** `4`
-- **New releases today:** `1`
-- **Last updated:** `2026-12-24 13:56 UTC`
+- **New releases today:** `2`
+- **Last updated:** `2026-12-24 19:59 UTC`
 
 ---
 
@@ -13,38 +13,38 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Judge Bans Meta Glasses Effective Immediately in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) | 458 | 193 | [HN](https://news.ycombinator.com/item?id=51036197) |
-| 2 | [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) | 320 | 199 | [HN](https://news.ycombinator.com/item?id=51036170) |
-| 3 | [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602) | 281 | 46 | [HN](https://news.ycombinator.com/item?id=51036267) |
-| 4 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | 486 | 227 | [HN](https://news.ycombinator.com/item?id=51033885) |
-| 5 | [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942) | 129 | 45 | [HN](https://news.ycombinator.com/item?id=51034783) |
-| 6 | [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/) | 76 | 38 | [HN](https://news.ycombinator.com/item?id=51035653) |
-| 7 | [Shellvetica](https://eieio.games/shellvetica/) | 1194 | 157 | [HN](https://news.ycombinator.com/item?id=51025885) |
-| 8 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 174 | 78 | [HN](https://news.ycombinator.com/item?id=51036098) |
-| 9 | [Sale of Meta glasses banned in the Netherlands](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden) | 57 | 8 | [HN](https://news.ycombinator.com/item?id=51036136) |
-| 10 | [Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti](https://mackgrenfell.com/berlin-wall) | 70 | 38 | [HN](https://news.ycombinator.com/item?id=51035998) |
+| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | 315 | 120 | [HN](https://news.ycombinator.com/item?id=51027595) |
+| 2 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | 294 | 129 | [HN](https://news.ycombinator.com/item?id=51039008) |
+| 3 | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | 132 | 14 | [HN](https://news.ycombinator.com/item?id=50991550) |
+| 4 | [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | 101 | 26 | [HN](https://news.ycombinator.com/item?id=51040075) |
+| 5 | [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html) | 43 | 20 | [HN](https://news.ycombinator.com/item?id=51041097) |
+| 6 | [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html) | 45 | 28 | [HN](https://news.ycombinator.com/item?id=51040683) |
+| 7 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 453 | 908 | [HN](https://news.ycombinator.com/item?id=51036098) |
+| 8 | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) | 57 | 33 | [HN](https://news.ycombinator.com/item?id=51028540) |
+| 9 | [For decades, he unclogged Mexico City's sewers. No one wants to replace him](https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html) | 43 | 22 | [HN](https://news.ycombinator.com/item?id=51028723) |
+| 10 | [The IBM mainframe: How it runs and why it survives (2023)](https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/) | 28 | 5 | [HN](https://news.ycombinator.com/item?id=51032936) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 23,914 | 670 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,013 | 414 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
-| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,727 | 332 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
-| 4 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,521 | 2 | ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-H… |
-| 5 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,446 | 147 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
-| 6 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,131 | 365 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
-| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,790 | 470 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
-| 8 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,539 | 15 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
-| 9 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,506 | 206 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
-| 10 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | Unknown | 1,482 | 2 | Completely uncensored AI image & video generator for adults (18+) with natural voice and… |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 24,037 | 677 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,141 | 425 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
+| 3 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | 3,802 | 340 | A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependen… |
+| 4 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,588 | 161 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
+| 5 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | Python | 2,517 | 2 | ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-H… |
+| 6 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,148 | 368 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | Unknown | 1,909 | 4 | Completely uncensored AI image & video generator for adults (18+) with natural voice and… |
+| 8 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,794 | 470 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
+| 9 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,551 | 18 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
+| 10 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,522 | 208 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
 
 ## Tracked Developer Tool Releases
 
 | Tool | Latest Version | Released | Status |
 |---|---|---|---|
 | [nodejs/node](https://github.com/nodejs/node) | [v27.0.0-alpha.0.5.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0) | 2026-12-23 | `Latest` |
-| [rust-lang/rust](https://github.com/rust-lang/rust) | [1.100.1](https://github.com/rust-lang/rust/releases/tag/1.100.1) | 2026-11-27 | `Latest` |
+| [rust-lang/rust](https://github.com/rust-lang/rust) | [1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 2026-12-24 | `NEW` |
 | [vercel/next.js](https://github.com/vercel/next.js) | [v16.5.3](https://github.com/vercel/next.js/releases/tag/v16.5.3) | 2026-12-17 | `Latest` |
 | [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) | 2026-12-24 | `NEW` |
 | [astral-sh/uv](https://github.com/astral-sh/uv) | [0.14.0](https://github.com/astral-sh/uv/releases/tag/0.14.0) | 2026-12-17 | `Latest` |
@@ -59,7 +59,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | Date | HN Stories | Rising Repos | New Releases | Data |
 |---|---:|---:|---:|---|
-| [2026-12-24](archive/2026/2026-12-24.md) | 10 | 10 | 1 | [JSON](data/2026/2026-12-24.json) |
+| [2026-12-24](archive/2026/2026-12-24.md) | 10 | 10 | 2 | [JSON](data/2026/2026-12-24.json) |
 | [2026-12-23](archive/2026/2026-12-23.md) | 10 | 10 | 1 | [JSON](data/2026/2026-12-23.json) |
 | [2026-12-22](archive/2026/2026-12-22.md) | 10 | 10 | 1 | [JSON](data/2026/2026-12-22.json) |
 | [2026-12-21](archive/2026/2026-12-21.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-21.json) |

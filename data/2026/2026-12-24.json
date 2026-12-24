@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 06:08 UTC",
+  "hacker_news": [
+    {
+      "id": 51032133,
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "hn_url": "https://news.ycombinator.com/item?id=51032133",
+      "score": 295,
+      "comments": 292,
+      "by": "frabjoused"
+    },
+    {
+      "id": 50999769,
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50999769",
+      "score": 580,
+      "comments": 853,
+      "by": "carnevalem"
+    },
+    {
+      "id": 51025885,
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "hn_url": "https://news.ycombinator.com/item?id=51025885",
+      "score": 1008,
+      "comments": 140,
+      "by": "samwho"
+    },
+    {
+      "id": 51010247,
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "hn_url": "https://news.ycombinator.com/item?id=51010247",
+      "score": 81,
+      "comments": 46,
+      "by": "rbanffy"
+    },
+    {
+      "id": 51030851,
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "hn_url": "https://news.ycombinator.com/item?id=51030851",
+      "score": 225,
+      "comments": 78,
+      "by": "gmays"
+    },
+    {
+      "id": 51030873,
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "hn_url": "https://news.ycombinator.com/item?id=51030873",
+      "score": 360,
+      "comments": 197,
+      "by": "seizethecheese"
+    },
+    {
+      "id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51026332",
+      "score": 395,
+      "comments": 184,
+      "by": "hubraumhugo"
+    },
+    {
+      "id": 51029028,
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "hn_url": "https://news.ycombinator.com/item?id=51029028",
+      "score": 171,
+      "comments": 97,
+      "by": "pavel_lishin"
+    },
+    {
+      "id": 51016384,
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "url": "https://paulirish.github.io/chromatype/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016384",
+      "score": 16,
+      "comments": 2,
+      "by": "paulirish"
+    },
+    {
+      "id": 51033607,
+      "title": "OpenAI just banned Codex from composing music through code",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "hn_url": "https://news.ycombinator.com/item?id=51033607",
+      "score": 25,
+      "comments": 10,
+      "by": "yawnxyz"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

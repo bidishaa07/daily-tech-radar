@@ -99,55 +99,63 @@
       "url": "https://github.com/the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": "Unknown",
-      "stars": 24635,
-      "forks": 691
+      "stars": 24674,
+      "forks": 693
     },
     {
       "full_name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 4532,
-      "forks": 736
+      "stars": 4729,
+      "forks": 772
     },
     {
       "full_name": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stars": 4531,
-      "forks": 465
+      "stars": 4574,
+      "forks": 474
     },
     {
       "full_name": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift",
-      "stars": 2870,
-      "forks": 198
+      "stars": 2900,
+      "forks": 202
     },
     {
       "full_name": "cvhris144/uncensored-ai-photo-video-generators",
       "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "language": "Unknown",
-      "stars": 2467,
+      "stars": 2540,
       "forks": 7
+    },
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "stars": 2256,
+      "forks": 193
     },
     {
       "full_name": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "language": "Python",
-      "stars": 2178,
-      "forks": 369
+      "stars": 2180,
+      "forks": 371
     },
     {
       "full_name": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript",
-      "stars": 1806,
+      "stars": 1809,
       "forks": 472
     },
     {
@@ -155,8 +163,8 @@
       "url": "https://github.com/RitOnchain/opentick",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "language": "HTML",
-      "stars": 1583,
-      "forks": 217
+      "stars": 1605,
+      "forks": 224
     },
     {
       "full_name": "vunokfertoas/codex-jailbreak",
@@ -165,14 +173,6 @@
       "language": "Python",
       "stars": 1576,
       "forks": 19
-    },
-    {
-      "full_name": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "language": "Rust",
-      "stars": 1309,
-      "forks": 117
     }
   ],
   "releases": [

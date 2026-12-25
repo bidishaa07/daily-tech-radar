@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-25](archive/2026/2026-12-25.md)
 - **Days archived:** `5`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-25 00:17 UTC`
+- **Last updated:** `2026-12-25 06:27 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | 881 | 321 | [HN](https://news.ycombinator.com/item?id=51027595) |
-| 2 | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | 589 | 81 | [HN](https://news.ycombinator.com/item?id=50991550) |
-| 3 | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | 241 | 48 | [HN](https://news.ycombinator.com/item?id=51041924) |
-| 4 | [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) | 84 | 17 | [HN](https://news.ycombinator.com/item?id=51043148) |
-| 5 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | 390 | 186 | [HN](https://news.ycombinator.com/item?id=51039008) |
-| 6 | [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) | 177 | 73 | [HN](https://news.ycombinator.com/item?id=51040075) |
-| 7 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 638 | 993 | [HN](https://news.ycombinator.com/item?id=51036098) |
-| 8 | [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) | 70 | 14 | [HN](https://news.ycombinator.com/item?id=51042528) |
-| 9 | [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) | 151 | 247 | [HN](https://news.ycombinator.com/item?id=51030842) |
-| 10 | [Show HN: Say Sans – see how English sounds](https://adam.am/saysans/) | 149 | 85 | [HN](https://news.ycombinator.com/item?id=51028540) |
+| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | 1348 | 470 | [HN](https://news.ycombinator.com/item?id=51027595) |
+| 2 | [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/) | 95 | 18 | [HN](https://news.ycombinator.com/item?id=51045612) |
+| 3 | [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) | 908 | 130 | [HN](https://news.ycombinator.com/item?id=50991550) |
+| 4 | [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) | 87 | 17 | [HN](https://news.ycombinator.com/item?id=51046440) |
+| 5 | [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) | 457 | 123 | [HN](https://news.ycombinator.com/item?id=51041924) |
+| 6 | [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB) | 68 | 34 | [HN](https://news.ycombinator.com/item?id=51045551) |
+| 7 | [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) | 238 | 71 | [HN](https://news.ycombinator.com/item?id=51043148) |
+| 8 | [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) | 1161 | 361 | [HN](https://news.ycombinator.com/item?id=51039205) |
+| 9 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | 473 | 214 | [HN](https://news.ycombinator.com/item?id=51039008) |
+| 10 | [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) | 763 | 1058 | [HN](https://news.ycombinator.com/item?id=51036098) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 24,088 | 679 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
-| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,231 | 429 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
-| 3 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,651 | 172 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
-| 4 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,157 | 368 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
-| 5 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | Unknown | 2,029 | 4 | Completely uncensored AI image & video generator for adults (18+) with natural voice and… |
-| 6 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,796 | 471 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
-| 7 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,555 | 19 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
-| 8 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,532 | 208 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
-| 9 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | Python | 1,172 | 14 | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenA… |
-| 10 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | 1,166 | 227 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM… |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | Unknown | 24,302 | 684 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthr… |
+| 2 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 4,334 | 437 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
+| 3 | [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | Swift | 2,742 | 181 | A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands… |
+| 4 | [yetone/alma](https://github.com/yetone/alma) | Go | 2,535 | 433 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 5 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | Unknown | 2,186 | 4 | Completely uncensored AI image & video generator for adults (18+) with natural voice and… |
+| 6 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | 2,166 | 368 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of del… |
+| 7 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | 1,799 | 471 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 front… |
+| 8 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,561 | 20 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
+| 9 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | 1,548 | 209 | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle.… |
+| 10 | [xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) | TypeScript | 1,232 | 157 | LokoSpace AI Desktop \| Forward Deployed Engineering (FDE), multi-agent collaboration, Ag… |
 
 ## Tracked Developer Tool Releases
 

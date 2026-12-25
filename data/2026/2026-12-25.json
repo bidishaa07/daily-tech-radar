@@ -1,96 +1,96 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25 17:37 UTC",
+  "generated_at": "2026-12-25 21:20 UTC",
   "hacker_news": [
+    {
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052051",
+      "score": 344,
+      "comments": 108,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51053272",
+      "score": 40,
+      "comments": 30,
+      "by": "azhenley"
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "score": 208,
+      "comments": 83,
+      "by": "ntnsndr"
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "hn_url": "https://news.ycombinator.com/item?id=51053147",
+      "score": 19,
+      "comments": 35,
+      "by": "floweronthehill"
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052363",
+      "score": 36,
+      "comments": 0,
+      "by": "tosh"
+    },
     {
       "id": 51050196,
       "title": "Found a backdoor on my NixOS laptop",
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
       "hn_url": "https://news.ycombinator.com/item?id=51050196",
-      "score": 264,
-      "comments": 149,
+      "score": 442,
+      "comments": 339,
       "by": "aendruk"
+    },
+    {
+      "id": 51052301,
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51052301",
+      "score": 64,
+      "comments": 23,
+      "by": "azhenley"
     },
     {
       "id": 51049398,
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
       "hn_url": "https://news.ycombinator.com/item?id=51049398",
-      "score": 382,
-      "comments": 131,
+      "score": 514,
+      "comments": 176,
       "by": "tosh"
     },
     {
-      "id": 51050669,
-      "title": "Inference Cooperative is AI under users' control",
-      "url": "https://docs.inference.coop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51050669",
-      "score": 64,
-      "comments": 11,
-      "by": "ntnsndr"
+      "id": 51051890,
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "hn_url": "https://news.ycombinator.com/item?id=51051890",
+      "score": 32,
+      "comments": 3,
+      "by": "johnnysilicio"
     },
     {
       "id": 51050528,
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "hn_url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 91,
-      "comments": 66,
+      "score": 207,
+      "comments": 143,
       "by": "dmitriisn"
-    },
-    {
-      "id": 51048325,
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
-      "hn_url": "https://news.ycombinator.com/item?id=51048325",
-      "score": 165,
-      "comments": 89,
-      "by": "frostbyte64"
-    },
-    {
-      "id": 51048999,
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "hn_url": "https://news.ycombinator.com/item?id=51048999",
-      "score": 76,
-      "comments": 17,
-      "by": "Michael_Kantor"
-    },
-    {
-      "id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "score": 1845,
-      "comments": 645,
-      "by": "jorispeeters"
-    },
-    {
-      "id": 51048937,
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "hn_url": "https://news.ycombinator.com/item?id=51048937",
-      "score": 581,
-      "comments": 228,
-      "by": "kyzo"
-    },
-    {
-      "id": 51050983,
-      "title": "Christmas HN Edition?",
-      "url": "https://news.ycombinator.com/item?id=51050983",
-      "hn_url": "https://news.ycombinator.com/item?id=51050983",
-      "score": 43,
-      "comments": 20,
-      "by": "hmokiguess"
-    },
-    {
-      "id": 51049880,
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "hn_url": "https://news.ycombinator.com/item?id=51049880",
-      "score": 157,
-      "comments": 24,
-      "by": "frostbyte64"
     }
   ],
   "github_rising": [

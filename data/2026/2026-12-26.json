@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 02:22 UTC",
+  "hacker_news": [
+    {
+      "id": 51052051,
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052051",
+      "score": 757,
+      "comments": 254,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51055724,
+      "title": "Dolphin Progress Release 2612",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "hn_url": "https://news.ycombinator.com/item?id=51055724",
+      "score": 33,
+      "comments": 5,
+      "by": "exploraz"
+    },
+    {
+      "id": 51053147,
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "hn_url": "https://news.ycombinator.com/item?id=51053147",
+      "score": 170,
+      "comments": 339,
+      "by": "floweronthehill"
+    },
+    {
+      "id": 51054983,
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "hn_url": "https://news.ycombinator.com/item?id=51054983",
+      "score": 68,
+      "comments": 26,
+      "by": "crab2"
+    },
+    {
+      "id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "score": 295,
+      "comments": 111,
+      "by": "ntnsndr"
+    },
+    {
+      "id": 51052363,
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "hn_url": "https://news.ycombinator.com/item?id=51052363",
+      "score": 126,
+      "comments": 5,
+      "by": "tosh"
+    },
+    {
+      "id": 51054657,
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "hn_url": "https://news.ycombinator.com/item?id=51054657",
+      "score": 52,
+      "comments": 13,
+      "by": "sohkamyung"
+    },
+    {
+      "id": 51053511,
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "hn_url": "https://news.ycombinator.com/item?id=51053511",
+      "score": 124,
+      "comments": 57,
+      "by": "aiNohY6g"
+    },
+    {
+      "id": 51053272,
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51053272",
+      "score": 104,
+      "comments": 57,
+      "by": "azhenley"
+    },
+    {
+      "id": 51051998,
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "hn_url": "https://news.ycombinator.com/item?id=51051998",
+      "score": 83,
+      "comments": 27,
+      "by": "Tomte"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

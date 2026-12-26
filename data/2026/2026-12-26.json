@@ -175,6 +175,79 @@
       "forks": 35
     }
   ],
-  "releases": [],
+  "releases": [
+    {
+      "repo": "nodejs/node",
+      "tag": "v27.0.0-alpha.0.5.0",
+      "name": "2026-12-23, Version 27.0.0-alpha.0.5.0 (Alpha), @aduh95",
+      "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0",
+      "published_date": "2026-12-23",
+      "is_new": false
+    },
+    {
+      "repo": "rust-lang/rust",
+      "tag": "1.101.0",
+      "name": "Rust 1.101.0",
+      "url": "https://github.com/rust-lang/rust/releases/tag/1.101.0",
+      "published_date": "2026-12-24",
+      "is_new": false
+    },
+    {
+      "repo": "vercel/next.js",
+      "tag": "v16.5.3",
+      "name": "v16.5.3",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "published_date": "2026-12-17",
+      "is_new": false
+    },
+    {
+      "repo": "vitejs/vite",
+      "tag": "v8.4.6",
+      "name": "v8.4.6",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6",
+      "published_date": "2026-12-24",
+      "is_new": false
+    },
+    {
+      "repo": "astral-sh/uv",
+      "tag": "0.14.0",
+      "name": "0.14.0",
+      "url": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+      "published_date": "2026-12-17",
+      "is_new": false
+    },
+    {
+      "repo": "astral-sh/ruff",
+      "tag": "0.17.8",
+      "name": "0.17.8",
+      "url": "https://github.com/astral-sh/ruff/releases/tag/0.17.8",
+      "published_date": "2026-12-17",
+      "is_new": false
+    },
+    {
+      "repo": "oven-sh/bun",
+      "tag": "bun-v1.5.0",
+      "name": "Bun v1.5",
+      "url": "https://github.com/oven-sh/bun/releases/tag/bun-v1.5.0",
+      "published_date": "2026-12-18",
+      "is_new": false
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "tag": "v4.3.5",
+      "name": "v4.3.5",
+      "url": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
+      "published_date": "2026-11-06",
+      "is_new": false
+    },
+    {
+      "repo": "microsoft/typescript",
+      "tag": "v7.1.2",
+      "name": "TypeScript 7.1.2",
+      "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+      "published_date": "2026-12-17",
+      "is_new": false
+    }
+  ],
   "errors": []
 }

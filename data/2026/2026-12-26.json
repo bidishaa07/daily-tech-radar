@@ -1,96 +1,96 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26 17:41 UTC",
+  "generated_at": "2026-12-26 21:52 UTC",
   "hacker_news": [
     {
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
-      "score": 162,
-      "comments": 69,
+      "score": 585,
+      "comments": 240,
       "by": "ksec"
     },
     {
+      "id": 51066416,
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "hn_url": "https://news.ycombinator.com/item?id=51066416",
+      "score": 51,
+      "comments": 5,
+      "by": "rdmuser"
+    },
+    {
+      "id": 51055663,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hn_url": "https://news.ycombinator.com/item?id=51055663",
+      "score": 184,
+      "comments": 35,
+      "by": "geox"
+    },
+    {
       "id": 51061881,
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "hn_url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 388,
-      "comments": 287,
+      "score": 1012,
+      "comments": 740,
       "by": "thelamer"
     },
     {
-      "id": 51062716,
-      "title": "Global Blackboard service outage due to security incident",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "hn_url": "https://news.ycombinator.com/item?id=51062716",
-      "score": 44,
-      "comments": 8,
-      "by": "dwm"
+      "id": 51066178,
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "hn_url": "https://news.ycombinator.com/item?id=51066178",
+      "score": 32,
+      "comments": 20,
+      "by": "magoghm"
     },
     {
-      "id": 51061402,
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51061402",
+      "id": 51063954,
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "hn_url": "https://news.ycombinator.com/item?id=51063954",
+      "score": 105,
+      "comments": 31,
+      "by": "acossta"
+    },
+    {
+      "id": 51066798,
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "hn_url": "https://news.ycombinator.com/item?id=51066798",
+      "score": 13,
+      "comments": 0,
+      "by": "dguard"
+    },
+    {
+      "id": 51057952,
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "hn_url": "https://news.ycombinator.com/item?id=51057952",
+      "score": 114,
+      "comments": 17,
+      "by": "geox"
+    },
+    {
+      "id": 51032454,
+      "title": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "hn_url": "https://news.ycombinator.com/item?id=51032454",
       "score": 63,
-      "comments": 39,
-      "by": "jequals5"
+      "comments": 18,
+      "by": "johnnyballgame"
     },
     {
-      "id": 51062162,
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "hn_url": "https://news.ycombinator.com/item?id=51062162",
-      "score": 222,
-      "comments": 70,
-      "by": "Betelbuddy"
-    },
-    {
-      "id": 51060641,
-      "title": "Simpler, Faster, Alternative to Nix",
-      "url": "https://namios.dev/#",
-      "hn_url": "https://news.ycombinator.com/item?id=51060641",
-      "score": 205,
-      "comments": 105,
-      "by": "kunnbb"
-    },
-    {
-      "id": 51063238,
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "hn_url": "https://news.ycombinator.com/item?id=51063238",
-      "score": 26,
-      "comments": 15,
-      "by": "pacarvalho"
-    },
-    {
-      "id": 51059526,
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "hn_url": "https://news.ycombinator.com/item?id=51059526",
+      "id": 51061657,
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "hn_url": "https://news.ycombinator.com/item?id=51061657",
       "score": 180,
-      "comments": 51,
-      "by": "tuct"
-    },
-    {
-      "id": 51052051,
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "hn_url": "https://news.ycombinator.com/item?id=51052051",
-      "score": 1331,
-      "comments": 487,
-      "by": "theanonymousone"
-    },
-    {
-      "id": 51061126,
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "hn_url": "https://news.ycombinator.com/item?id=51061126",
-      "score": 91,
-      "comments": 88,
-      "by": "ilumanty"
+      "comments": 229,
+      "by": "JohnHammersley"
     }
   ],
   "github_rising": [

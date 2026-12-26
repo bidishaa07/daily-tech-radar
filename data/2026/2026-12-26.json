@@ -99,80 +99,80 @@
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 5706,
-      "forks": 902
-    },
-    {
-      "full_name": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "language": "Python",
-      "stars": 4796,
-      "forks": 489
+      "stars": 6068,
+      "forks": 956
     },
     {
       "full_name": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 4405,
-      "forks": 392
+      "stars": 5552,
+      "forks": 549
     },
     {
-      "full_name": "vunokfertoas/codex-jailbreak",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "full_name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
-      "stars": 1586,
-      "forks": 23
+      "stars": 4910,
+      "forks": 495
     },
     {
       "full_name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 1323,
-      "forks": 42
+      "stars": 2332,
+      "forks": 89
+    },
+    {
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "language": "Unknown",
+      "stars": 1725,
+      "forks": 3
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 1647,
+      "forks": 106
+    },
+    {
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "language": "Python",
+      "stars": 1589,
+      "forks": 23
     },
     {
       "full_name": "whstudio123/ChipCell",
       "url": "https://github.com/whstudio123/ChipCell",
       "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "language": "C",
-      "stars": 1212,
-      "forks": 242
-    },
-    {
-      "full_name": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "language": "Python",
-      "stars": 1209,
-      "forks": 73
-    },
-    {
-      "full_name": "khang99kl/ai-pentest",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "language": "Python",
-      "stars": 1193,
-      "forks": 15
-    },
-    {
-      "full_name": "qybaihe/skyphone",
-      "url": "https://github.com/qybaihe/skyphone",
-      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "language": "Rust",
-      "stars": 1189,
-      "forks": 181
+      "stars": 1232,
+      "forks": 248
     },
     {
       "full_name": "pingdotgg/t3os",
       "url": "https://github.com/pingdotgg/t3os",
       "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
       "language": "Python",
-      "stars": 1041,
-      "forks": 63
+      "stars": 1231,
+      "forks": 80
+    },
+    {
+      "full_name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "language": "Rust",
+      "stars": 1217,
+      "forks": 183
     }
   ],
   "releases": [

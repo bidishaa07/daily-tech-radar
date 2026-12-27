@@ -1,96 +1,96 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 01:30 UTC",
+  "generated_at": "2026-12-27 08:51 UTC",
   "hacker_news": [
+    {
+      "id": 51071146,
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "hn_url": "https://news.ycombinator.com/item?id=51071146",
+      "score": 63,
+      "comments": 5,
+      "by": "ksec"
+    },
     {
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
-      "score": 772,
-      "comments": 323,
+      "score": 1001,
+      "comments": 397,
       "by": "ksec"
     },
     {
-      "id": 51066798,
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "hn_url": "https://news.ycombinator.com/item?id=51066798",
-      "score": 112,
-      "comments": 21,
-      "by": "dguard"
+      "id": 51065904,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "hn_url": "https://news.ycombinator.com/item?id=51065904",
+      "score": 255,
+      "comments": 13,
+      "by": "ndr"
     },
     {
-      "id": 51066416,
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "hn_url": "https://news.ycombinator.com/item?id=51066416",
-      "score": 127,
-      "comments": 37,
-      "by": "rdmuser"
+      "id": 51071138,
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "hn_url": "https://news.ycombinator.com/item?id=51071138",
+      "score": 33,
+      "comments": 12,
+      "by": "doodlesdev"
     },
     {
-      "id": 51061881,
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "hn_url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1275,
-      "comments": 937,
-      "by": "thelamer"
+      "id": 51070087,
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "hn_url": "https://news.ycombinator.com/item?id=51070087",
+      "score": 82,
+      "comments": 83,
+      "by": "gmays"
     },
     {
-      "id": 51055663,
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "hn_url": "https://news.ycombinator.com/item?id=51055663",
-      "score": 251,
-      "comments": 58,
-      "by": "geox"
-    },
-    {
-      "id": 51068052,
-      "title": "The Art of the Holzhausen",
-      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51068052",
-      "score": 24,
+      "id": 51033495,
+      "title": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "hn_url": "https://news.ycombinator.com/item?id=51033495",
+      "score": 51,
       "comments": 4,
-      "by": "flannery"
+      "by": "wewewedxfgdf"
     },
     {
-      "id": 51066178,
-      "title": "C/C++: Faster Than Light Compiler",
-      "url": "https://rysana.com/ftlc",
-      "hn_url": "https://news.ycombinator.com/item?id=51066178",
-      "score": 113,
-      "comments": 77,
-      "by": "magoghm"
+      "id": 51070142,
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51070142",
+      "score": 71,
+      "comments": 10,
+      "by": "droidjj"
     },
     {
-      "id": 51057952,
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "hn_url": "https://news.ycombinator.com/item?id=51057952",
-      "score": 161,
-      "comments": 39,
-      "by": "geox"
+      "id": 51035138,
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "hn_url": "https://news.ycombinator.com/item?id=51035138",
+      "score": 28,
+      "comments": 8,
+      "by": "luu"
     },
     {
-      "id": 51063954,
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "hn_url": "https://news.ycombinator.com/item?id=51063954",
-      "score": 142,
-      "comments": 66,
-      "by": "acossta"
+      "id": 51070459,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51070459",
+      "score": 31,
+      "comments": 11,
+      "by": "peter_d_sherman"
     },
     {
-      "id": 51061657,
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "hn_url": "https://news.ycombinator.com/item?id=51061657",
-      "score": 264,
-      "comments": 311,
-      "by": "JohnHammersley"
+      "id": 51070392,
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "hn_url": "https://news.ycombinator.com/item?id=51070392",
+      "score": 51,
+      "comments": 4,
+      "by": "JDDunn9"
     }
   ],
   "github_rising": [

@@ -1,96 +1,96 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 16:59 UTC",
+  "generated_at": "2026-12-27 22:18 UTC",
   "hacker_news": [
     {
-      "id": 51072633,
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "hn_url": "https://news.ycombinator.com/item?id=51072633",
-      "score": 336,
-      "comments": 119,
-      "by": "quantumauditlab"
+      "id": 51074546,
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn_url": "https://news.ycombinator.com/item?id=51074546",
+      "score": 635,
+      "comments": 276,
+      "by": "joshstrange"
+    },
+    {
+      "id": 51075712,
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "hn_url": "https://news.ycombinator.com/item?id=51075712",
+      "score": 368,
+      "comments": 69,
+      "by": "matthewmatthew"
+    },
+    {
+      "id": 51045308,
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51045308",
+      "score": 53,
+      "comments": 15,
+      "by": "u1hcw9nx"
     },
     {
       "id": 51073598,
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
-      "score": 121,
-      "comments": 68,
+      "score": 308,
+      "comments": 223,
       "by": "acossta"
     },
     {
-      "id": 51073734,
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "url": "https://tinyapps.org/",
-      "hn_url": "https://news.ycombinator.com/item?id=51073734",
-      "score": 126,
-      "comments": 15,
-      "by": "_mpn_"
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "hn_url": "https://news.ycombinator.com/item?id=51072633",
+      "score": 495,
+      "comments": 158,
+      "by": "quantumauditlab"
     },
     {
       "id": 51074580,
       "title": "Model_Citizens: 40th Chaos Communication Congress",
       "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "hn_url": "https://news.ycombinator.com/item?id=51074580",
-      "score": 49,
-      "comments": 4,
+      "score": 183,
+      "comments": 88,
       "by": "sebastian_z"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51073734",
+      "score": 275,
+      "comments": 53,
+      "by": "_mpn_"
+    },
+    {
+      "id": 51076855,
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "hn_url": "https://news.ycombinator.com/item?id=51076855",
+      "score": 158,
+      "comments": 59,
+      "by": "brandonb"
     },
     {
       "id": 51072336,
       "title": "Asahi Linux Progress Linux 7.4",
       "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "hn_url": "https://news.ycombinator.com/item?id=51072336",
-      "score": 277,
-      "comments": 120,
+      "score": 413,
+      "comments": 169,
       "by": "hjun1052"
     },
     {
-      "id": 51072509,
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
-      "hn_url": "https://news.ycombinator.com/item?id=51072509",
-      "score": 155,
-      "comments": 70,
-      "by": "bryanrasmussen"
-    },
-    {
-      "id": 51035710,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "hn_url": "https://news.ycombinator.com/item?id=51035710",
-      "score": 201,
-      "comments": 61,
-      "by": "kugurerdem"
-    },
-    {
-      "id": 51036693,
-      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "hn_url": "https://news.ycombinator.com/item?id=51036693",
-      "score": 41,
-      "comments": 9,
-      "by": "gigatexal"
-    },
-    {
-      "id": 51071146,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "hn_url": "https://news.ycombinator.com/item?id=51071146",
-      "score": 221,
-      "comments": 42,
-      "by": "ksec"
-    },
-    {
-      "id": 51065904,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "hn_url": "https://news.ycombinator.com/item?id=51065904",
-      "score": 480,
-      "comments": 37,
-      "by": "ndr"
+      "id": 51077249,
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "hn_url": "https://news.ycombinator.com/item?id=51077249",
+      "score": 98,
+      "comments": 45,
+      "by": "cs702"
     }
   ],
   "github_rising": [

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 01:30 UTC",
+  "hacker_news": [
+    {
+      "id": 51062875,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "hn_url": "https://news.ycombinator.com/item?id=51062875",
+      "score": 772,
+      "comments": 323,
+      "by": "ksec"
+    },
+    {
+      "id": 51066798,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "hn_url": "https://news.ycombinator.com/item?id=51066798",
+      "score": 112,
+      "comments": 21,
+      "by": "dguard"
+    },
+    {
+      "id": 51066416,
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "hn_url": "https://news.ycombinator.com/item?id=51066416",
+      "score": 127,
+      "comments": 37,
+      "by": "rdmuser"
+    },
+    {
+      "id": 51061881,
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "hn_url": "https://news.ycombinator.com/item?id=51061881",
+      "score": 1275,
+      "comments": 937,
+      "by": "thelamer"
+    },
+    {
+      "id": 51055663,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "hn_url": "https://news.ycombinator.com/item?id=51055663",
+      "score": 251,
+      "comments": 58,
+      "by": "geox"
+    },
+    {
+      "id": 51068052,
+      "title": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51068052",
+      "score": 24,
+      "comments": 4,
+      "by": "flannery"
+    },
+    {
+      "id": 51066178,
+      "title": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "hn_url": "https://news.ycombinator.com/item?id=51066178",
+      "score": 113,
+      "comments": 77,
+      "by": "magoghm"
+    },
+    {
+      "id": 51057952,
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "hn_url": "https://news.ycombinator.com/item?id=51057952",
+      "score": 161,
+      "comments": 39,
+      "by": "geox"
+    },
+    {
+      "id": 51063954,
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "hn_url": "https://news.ycombinator.com/item?id=51063954",
+      "score": 142,
+      "comments": 66,
+      "by": "acossta"
+    },
+    {
+      "id": 51061657,
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "hn_url": "https://news.ycombinator.com/item?id=51061657",
+      "score": 264,
+      "comments": 311,
+      "by": "JohnHammersley"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

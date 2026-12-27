@@ -1,23 +1,86 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27 08:51 UTC",
+  "generated_at": "2026-12-27 16:59 UTC",
   "hacker_news": [
+    {
+      "id": 51072633,
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "hn_url": "https://news.ycombinator.com/item?id=51072633",
+      "score": 336,
+      "comments": 119,
+      "by": "quantumauditlab"
+    },
+    {
+      "id": 51073598,
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "hn_url": "https://news.ycombinator.com/item?id=51073598",
+      "score": 121,
+      "comments": 68,
+      "by": "acossta"
+    },
+    {
+      "id": 51073734,
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51073734",
+      "score": 126,
+      "comments": 15,
+      "by": "_mpn_"
+    },
+    {
+      "id": 51074580,
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51074580",
+      "score": 49,
+      "comments": 4,
+      "by": "sebastian_z"
+    },
+    {
+      "id": 51072336,
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "hn_url": "https://news.ycombinator.com/item?id=51072336",
+      "score": 277,
+      "comments": 120,
+      "by": "hjun1052"
+    },
+    {
+      "id": 51072509,
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "hn_url": "https://news.ycombinator.com/item?id=51072509",
+      "score": 155,
+      "comments": 70,
+      "by": "bryanrasmussen"
+    },
+    {
+      "id": 51035710,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "hn_url": "https://news.ycombinator.com/item?id=51035710",
+      "score": 201,
+      "comments": 61,
+      "by": "kugurerdem"
+    },
+    {
+      "id": 51036693,
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "hn_url": "https://news.ycombinator.com/item?id=51036693",
+      "score": 41,
+      "comments": 9,
+      "by": "gigatexal"
+    },
     {
       "id": 51071146,
       "title": "Dav1d 1.6.0 Concorde",
       "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
       "hn_url": "https://news.ycombinator.com/item?id=51071146",
-      "score": 63,
-      "comments": 5,
-      "by": "ksec"
-    },
-    {
-      "id": 51062875,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "hn_url": "https://news.ycombinator.com/item?id=51062875",
-      "score": 1001,
-      "comments": 397,
+      "score": 221,
+      "comments": 42,
       "by": "ksec"
     },
     {
@@ -25,72 +88,9 @@
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "hn_url": "https://news.ycombinator.com/item?id=51065904",
-      "score": 255,
-      "comments": 13,
+      "score": 480,
+      "comments": 37,
       "by": "ndr"
-    },
-    {
-      "id": 51071138,
-      "title": "Stryker – What is mutation testing?",
-      "url": "https://stryker-mutator.io/docs/",
-      "hn_url": "https://news.ycombinator.com/item?id=51071138",
-      "score": 33,
-      "comments": 12,
-      "by": "doodlesdev"
-    },
-    {
-      "id": 51070087,
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "hn_url": "https://news.ycombinator.com/item?id=51070087",
-      "score": 82,
-      "comments": 83,
-      "by": "gmays"
-    },
-    {
-      "id": 51033495,
-      "title": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "hn_url": "https://news.ycombinator.com/item?id=51033495",
-      "score": 51,
-      "comments": 4,
-      "by": "wewewedxfgdf"
-    },
-    {
-      "id": 51070142,
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070142",
-      "score": 71,
-      "comments": 10,
-      "by": "droidjj"
-    },
-    {
-      "id": 51035138,
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "hn_url": "https://news.ycombinator.com/item?id=51035138",
-      "score": 28,
-      "comments": 8,
-      "by": "luu"
-    },
-    {
-      "id": 51070459,
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51070459",
-      "score": 31,
-      "comments": 11,
-      "by": "peter_d_sherman"
-    },
-    {
-      "id": 51070392,
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070392",
-      "score": 51,
-      "comments": 4,
-      "by": "JDDunn9"
     }
   ],
   "github_rising": [

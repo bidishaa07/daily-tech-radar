@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28 06:40 UTC",
+  "hacker_news": [
+    {
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "hn_url": "https://news.ycombinator.com/item?id=51081074",
+      "score": 165,
+      "comments": 32,
+      "by": "pavel_lishin"
+    },
+    {
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "hn_url": "https://news.ycombinator.com/item?id=51080048",
+      "score": 367,
+      "comments": 198,
+      "by": "cwaffles"
+    },
+    {
+      "id": 51081476,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "hn_url": "https://news.ycombinator.com/item?id=51081476",
+      "score": 49,
+      "comments": 2,
+      "by": "ircompute"
+    },
+    {
+      "id": 51074546,
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "hn_url": "https://news.ycombinator.com/item?id=51074546",
+      "score": 1327,
+      "comments": 583,
+      "by": "joshstrange"
+    },
+    {
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "hn_url": "https://news.ycombinator.com/item?id=51080837",
+      "score": 865,
+      "comments": 239,
+      "by": "stefan_"
+    },
+    {
+      "id": 51079983,
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "hn_url": "https://news.ycombinator.com/item?id=51079983",
+      "score": 120,
+      "comments": 47,
+      "by": "geerlingguy"
+    },
+    {
+      "id": 51080177,
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "hn_url": "https://news.ycombinator.com/item?id=51080177",
+      "score": 78,
+      "comments": 167,
+      "by": "cookiengineer"
+    },
+    {
+      "id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "hn_url": "https://news.ycombinator.com/item?id=51079804",
+      "score": 95,
+      "comments": 56,
+      "by": "andsoitis"
+    },
+    {
+      "id": 51081936,
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51081936",
+      "score": 26,
+      "comments": 0,
+      "by": "mindracer"
+    },
+    {
+      "id": 51080492,
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "hn_url": "https://news.ycombinator.com/item?id=51080492",
+      "score": 73,
+      "comments": 34,
+      "by": "kakedadaba"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

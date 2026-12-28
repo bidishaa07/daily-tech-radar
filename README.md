@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-28](archive/2026/2026-12-28.md)
 - **Days archived:** `8`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-28 06:40 UTC`
+- **Last updated:** `2026-12-28 19:03 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | 165 | 32 | [HN](https://news.ycombinator.com/item?id=51081074) |
-| 2 | [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) | 367 | 198 | [HN](https://news.ycombinator.com/item?id=51080048) |
-| 3 | [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) | 49 | 2 | [HN](https://news.ycombinator.com/item?id=51081476) |
-| 4 | [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | 1327 | 583 | [HN](https://news.ycombinator.com/item?id=51074546) |
-| 5 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | 865 | 239 | [HN](https://news.ycombinator.com/item?id=51080837) |
-| 6 | [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) | 120 | 47 | [HN](https://news.ycombinator.com/item?id=51079983) |
-| 7 | [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) | 78 | 167 | [HN](https://news.ycombinator.com/item?id=51080177) |
-| 8 | [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) | 95 | 56 | [HN](https://news.ycombinator.com/item?id=51079804) |
-| 9 | [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html) | 26 | 0 | [HN](https://news.ycombinator.com/item?id=51081936) |
-| 10 | [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) | 73 | 34 | [HN](https://news.ycombinator.com/item?id=51080492) |
+| 1 | [Claymation with Three.js](https://github.com/fournarin/claymation) | 263 | 62 | [HN](https://news.ycombinator.com/item?id=51090336) |
+| 2 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) | 135 | 30 | [HN](https://news.ycombinator.com/item?id=51090466) |
+| 3 | [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) | 390 | 94 | [HN](https://news.ycombinator.com/item?id=51087429) |
+| 4 | [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/) | 197 | 26 | [HN](https://news.ycombinator.com/item?id=51086990) |
+| 5 | [A new A.I. find in a 1968 photo from space: The flash of a nuclear test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html) | 126 | 58 | [HN](https://news.ycombinator.com/item?id=51036649) |
+| 6 | [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) | 1246 | 411 | [HN](https://news.ycombinator.com/item?id=51086611) |
+| 7 | [QBasically](https://www.qbasically.com/) | 104 | 44 | [HN](https://news.ycombinator.com/item?id=51089265) |
+| 8 | [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | 735 | 178 | [HN](https://news.ycombinator.com/item?id=51081074) |
+| 9 | [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/) | 11 | 0 | [HN](https://news.ycombinator.com/item?id=51090522) |
+| 10 | [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) | 132 | 35 | [HN](https://news.ycombinator.com/item?id=51086720) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 9,348 | 977 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 7,251 | 1,120 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 4,857 | 252 | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 3,545 | 246 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 5 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | Unknown | 3,094 | 5 | Compare AI image and video generators by quality, consistency and cost per result. Explor… |
-| 6 | [jualatikah/rob](https://github.com/jualatikah/rob) | CSS | 2,631 | 4 | No description provided. |
-| 7 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | Unknown | 2,615 | 4 | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video gener… |
-| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 1,722 | 107 | FTLC is a C and C++ compiler |
-| 9 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | 1,645 | 1 | Lossless Scaling is a versatile application for resizing images and videos without qualit… |
-| 10 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | JavaScript | 1,481 | 187 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 10,428 | 1,107 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 7,642 | 1,176 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 5,622 | 299 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 4,121 | 286 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 5 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | Unknown | 2,613 | 4 | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video gener… |
+| 6 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | JavaScript | 2,355 | 260 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| 7 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | JavaScript | 1,959 | 4 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, we… |
+| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 1,888 | 116 | FTLC is a C and C++ compiler |
+| 9 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 1,675 | 117 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | 1,465 | 259 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
 
 ## Tracked Developer Tool Releases
 

@@ -2,10 +2,10 @@
 
 An automated daily digest that curates top **Hacker News** stories, **rising GitHub repositories**, and **latest releases** from major developer tools into a searchable Markdown & JSON archive.
 
-- **Latest issue:** [2026-12-27](archive/2026/2026-12-27.md)
-- **Days archived:** `7`
+- **Latest issue:** [2026-12-28](archive/2026/2026-12-28.md)
+- **Days archived:** `8`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-27 22:18 UTC`
+- **Last updated:** `2026-12-28 06:40 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | 635 | 276 | [HN](https://news.ycombinator.com/item?id=51074546) |
-| 2 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) | 368 | 69 | [HN](https://news.ycombinator.com/item?id=51075712) |
-| 3 | [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html) | 53 | 15 | [HN](https://news.ycombinator.com/item?id=51045308) |
-| 4 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | 308 | 223 | [HN](https://news.ycombinator.com/item?id=51073598) |
-| 5 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) | 495 | 158 | [HN](https://news.ycombinator.com/item?id=51072633) |
-| 6 | [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) | 183 | 88 | [HN](https://news.ycombinator.com/item?id=51074580) |
-| 7 | [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) | 275 | 53 | [HN](https://news.ycombinator.com/item?id=51073734) |
-| 8 | [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm) | 158 | 59 | [HN](https://news.ycombinator.com/item?id=51076855) |
-| 9 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) | 413 | 169 | [HN](https://news.ycombinator.com/item?id=51072336) |
-| 10 | [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) | 98 | 45 | [HN](https://news.ycombinator.com/item?id=51077249) |
+| 1 | [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) | 165 | 32 | [HN](https://news.ycombinator.com/item?id=51081074) |
+| 2 | [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) | 367 | 198 | [HN](https://news.ycombinator.com/item?id=51080048) |
+| 3 | [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) | 49 | 2 | [HN](https://news.ycombinator.com/item?id=51081476) |
+| 4 | [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | 1327 | 583 | [HN](https://news.ycombinator.com/item?id=51074546) |
+| 5 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | 865 | 239 | [HN](https://news.ycombinator.com/item?id=51080837) |
+| 6 | [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community) | 120 | 47 | [HN](https://news.ycombinator.com/item?id=51079983) |
+| 7 | [Ask HN: What are you building in your Christmas holidays?](https://news.ycombinator.com/item?id=51080177) | 78 | 167 | [HN](https://news.ycombinator.com/item?id=51080177) |
+| 8 | [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) | 95 | 56 | [HN](https://news.ycombinator.com/item?id=51079804) |
+| 9 | [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html) | 26 | 0 | [HN](https://news.ycombinator.com/item?id=51081936) |
+| 10 | [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) | 73 | 34 | [HN](https://news.ycombinator.com/item?id=51080492) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 8,560 | 907 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 6,827 | 1,059 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | 5,430 | 548 | A curated collection of real-world UI interactions, motion patterns, and design guides fo… |
-| 4 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 4,454 | 223 | A code-first film studio written in Blood |
-| 5 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 3,213 | 216 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 6 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | Unknown | 2,921 | 5 | Compare AI image and video generators by quality, consistency and cost per result. Explor… |
-| 7 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | Unknown | 2,575 | 4 | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video gener… |
-| 8 | [jualatikah/rob](https://github.com/jualatikah/rob) | CSS | 2,399 | 3 | No description provided. |
-| 9 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | 1,641 | 0 | Lossless Scaling is a versatile application for resizing images and videos without qualit… |
-| 10 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | Python | 1,616 | 25 | Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、cod… |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 9,348 | 977 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 7,251 | 1,120 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 4,857 | 252 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 3,545 | 246 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 5 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | Unknown | 3,094 | 5 | Compare AI image and video generators by quality, consistency and cost per result. Explor… |
+| 6 | [jualatikah/rob](https://github.com/jualatikah/rob) | CSS | 2,631 | 4 | No description provided. |
+| 7 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | Unknown | 2,615 | 4 | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video gener… |
+| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 1,722 | 107 | FTLC is a C and C++ compiler |
+| 9 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | 1,645 | 1 | Lossless Scaling is a versatile application for resizing images and videos without qualit… |
+| 10 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | JavaScript | 1,481 | 187 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
 
 ## Tracked Developer Tool Releases
 
@@ -59,6 +59,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | Date | HN Stories | Rising Repos | New Releases | Data |
 |---|---:|---:|---:|---|
+| [2026-12-28](archive/2026/2026-12-28.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-28.json) |
 | [2026-12-27](archive/2026/2026-12-27.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-27.json) |
 | [2026-12-26](archive/2026/2026-12-26.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-26.json) |
 | [2026-12-25](archive/2026/2026-12-25.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-25.json) |

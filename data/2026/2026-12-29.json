@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 02:58 UTC",
+  "hacker_news": [
+    {
+      "id": 51090336,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "hn_url": "https://news.ycombinator.com/item?id=51090336",
+      "score": 648,
+      "comments": 106,
+      "by": "_doctor_love"
+    },
+    {
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "hn_url": "https://news.ycombinator.com/item?id=51092981",
+      "score": 318,
+      "comments": 99,
+      "by": "ChrisArchitect"
+    },
+    {
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=51093837",
+      "score": 1308,
+      "comments": 290,
+      "by": "hdjY28"
+    },
+    {
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "hn_url": "https://news.ycombinator.com/item?id=51090466",
+      "score": 460,
+      "comments": 103,
+      "by": "geerlingguy"
+    },
+    {
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "hn_url": "https://news.ycombinator.com/item?id=51095312",
+      "score": 121,
+      "comments": 24,
+      "by": "WaluigiBSOD"
+    },
+    {
+      "id": 51093131,
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "hn_url": "https://news.ycombinator.com/item?id=51093131",
+      "score": 320,
+      "comments": 179,
+      "by": "airhangerf15"
+    },
+    {
+      "id": 51069475,
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51069475",
+      "score": 65,
+      "comments": 11,
+      "by": "ibobev"
+    },
+    {
+      "id": 51093851,
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "hn_url": "https://news.ycombinator.com/item?id=51093851",
+      "score": 735,
+      "comments": 259,
+      "by": "prototo3"
+    },
+    {
+      "id": 51093501,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "hn_url": "https://news.ycombinator.com/item?id=51093501",
+      "score": 645,
+      "comments": 318,
+      "by": "LawnGnome"
+    },
+    {
+      "id": 51078317,
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "hn_url": "https://news.ycombinator.com/item?id=51078317",
+      "score": 24,
+      "comments": 0,
+      "by": "userbinator"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

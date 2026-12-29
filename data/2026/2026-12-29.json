@@ -93,7 +93,88 @@
       "by": "userbinator"
     }
   ],
-  "github_rising": [],
+  "github_rising": [
+    {
+      "full_name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "stars": 10802,
+      "forks": 1158
+    },
+    {
+      "full_name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "stars": 7737,
+      "forks": 1191
+    },
+    {
+      "full_name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "language": "C",
+      "stars": 6010,
+      "forks": 317
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 4329,
+      "forks": 303
+    },
+    {
+      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "language": "Unknown",
+      "stars": 2771,
+      "forks": 4
+    },
+    {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "stars": 2558,
+      "forks": 280
+    },
+    {
+      "full_name": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "language": "JavaScript",
+      "stars": 1959,
+      "forks": 4
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stars": 1937,
+      "forks": 121
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "language": "C++",
+      "stars": 1766,
+      "forks": 126
+    },
+    {
+      "full_name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
+      "stars": 1510,
+      "forks": 269
+    }
+  ],
   "releases": [],
   "errors": []
 }

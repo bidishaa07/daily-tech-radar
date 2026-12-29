@@ -99,80 +99,80 @@
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 11465,
-      "forks": 1253
+      "stars": 11934,
+      "forks": 1314
     },
     {
       "full_name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 7943,
-      "forks": 1241
+      "stars": 8027,
+      "forks": 1264
     },
     {
       "full_name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 6443,
-      "forks": 351
+      "stars": 6771,
+      "forks": 377
     },
     {
       "full_name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 4626,
-      "forks": 337
-    },
-    {
-      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "description": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "language": "Unknown",
-      "stars": 3128,
-      "forks": 6
+      "stars": 4888,
+      "forks": 366
     },
     {
       "full_name": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript",
-      "stars": 2912,
-      "forks": 296
+      "stars": 3076,
+      "forks": 307
     },
     {
       "full_name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stars": 2028,
-      "forks": 139
+      "stars": 2335,
+      "forks": 153
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "C",
+      "stars": 2107,
+      "forks": 263
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2063,
+      "forks": 40
     },
     {
       "full_name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stars": 1987,
-      "forks": 127
+      "stars": 2048,
+      "forks": 129
     },
     {
       "full_name": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
       "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
       "language": "JavaScript",
-      "stars": 1957,
-      "forks": 4
-    },
-    {
-      "full_name": "brocketdesign/cat-cursor",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "language": "Swift",
-      "stars": 1597,
-      "forks": 289
+      "stars": 1956,
+      "forks": 6
     }
   ],
   "releases": [

@@ -1,96 +1,96 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 12:35 UTC",
+  "generated_at": "2026-12-29 21:14 UTC",
   "hacker_news": [
+    {
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "score": 1310,
+      "comments": 688,
+      "by": "acossta"
+    },
+    {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn_url": "https://news.ycombinator.com/item?id=51109070",
+      "score": 150,
+      "comments": 30,
+      "by": "MrFinch"
+    },
+    {
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51106419",
+      "score": 401,
+      "comments": 169,
+      "by": "plurby"
+    },
+    {
+      "id": 51105330,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "hn_url": "https://news.ycombinator.com/item?id=51105330",
+      "score": 358,
+      "comments": 95,
+      "by": "CostasSarantino"
+    },
+    {
+      "id": 51109633,
+      "title": "Six Polls Say Americans Have Lost Confidence in Food Safety",
+      "url": "https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/",
+      "hn_url": "https://news.ycombinator.com/item?id=51109633",
+      "score": 22,
+      "comments": 2,
+      "by": "speckx"
+    },
+    {
+      "id": 51109304,
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "hn_url": "https://news.ycombinator.com/item?id=51109304",
+      "score": 30,
+      "comments": 6,
+      "by": "agusnicco"
+    },
+    {
+      "id": 51109563,
+      "title": "Opus 5.6 refuses to write Umber Finch",
+      "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+      "hn_url": "https://news.ycombinator.com/item?id=51109563",
+      "score": 27,
+      "comments": 2,
+      "by": "cochne"
+    },
     {
       "id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
-      "score": 102,
-      "comments": 52,
+      "score": 667,
+      "comments": 368,
       "by": "g0xA52A2A"
     },
     {
-      "id": 51101836,
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51101836",
-      "score": 65,
-      "comments": 5,
-      "by": "vincengomes"
+      "id": 51107845,
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "hn_url": "https://news.ycombinator.com/item?id=51107845",
+      "score": 423,
+      "comments": 180,
+      "by": "arlogilbert"
     },
     {
-      "id": 51097445,
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "hn_url": "https://news.ycombinator.com/item?id=51097445",
-      "score": 790,
-      "comments": 577,
-      "by": "matthieu_bl"
-    },
-    {
-      "id": 51101985,
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "hn_url": "https://news.ycombinator.com/item?id=51101985",
-      "score": 75,
-      "comments": 34,
-      "by": "frabjoused"
-    },
-    {
-      "id": 51097527,
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "hn_url": "https://news.ycombinator.com/item?id=51097527",
-      "score": 429,
-      "comments": 156,
-      "by": "mmh0000"
-    },
-    {
-      "id": 51093131,
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "hn_url": "https://news.ycombinator.com/item?id=51093131",
-      "score": 702,
-      "comments": 319,
-      "by": "airhangerf15"
-    },
-    {
-      "id": 51090336,
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "hn_url": "https://news.ycombinator.com/item?id=51090336",
-      "score": 881,
-      "comments": 148,
-      "by": "_doctor_love"
-    },
-    {
-      "id": 51046697,
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "hn_url": "https://news.ycombinator.com/item?id=51046697",
-      "score": 17,
-      "comments": 1,
-      "by": "userbinator"
-    },
-    {
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "hn_url": "https://news.ycombinator.com/item?id=51092981",
-      "score": 498,
-      "comments": 171,
-      "by": "ChrisArchitect"
-    },
-    {
-      "id": 51090466,
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "hn_url": "https://news.ycombinator.com/item?id=51090466",
-      "score": 599,
-      "comments": 163,
-      "by": "geerlingguy"
+      "id": 51108394,
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "hn_url": "https://news.ycombinator.com/item?id=51108394",
+      "score": 48,
+      "comments": 11,
+      "by": "layer8"
     }
   ],
   "github_rising": [

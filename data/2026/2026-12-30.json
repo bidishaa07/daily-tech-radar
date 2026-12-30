@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 11:50 UTC",
+  "generated_at": "2026-12-30 11:53 UTC",
   "hacker_news": [
     {
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
       "hn_url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 355,
-      "comments": 242,
+      "score": 361,
+      "comments": 247,
       "by": "amarlearning"
     },
     {
@@ -17,7 +17,7 @@
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "hn_url": "https://news.ycombinator.com/item?id=51117176",
       "score": 51,
-      "comments": 20,
+      "comments": 22,
       "by": "hubraumhugo"
     },
     {
@@ -25,7 +25,7 @@
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "hn_url": "https://news.ycombinator.com/item?id=51109070",
-      "score": 1171,
+      "score": 1174,
       "comments": 500,
       "by": "MrFinch"
     },
@@ -57,30 +57,30 @@
       "by": "ex-aws-dude"
     },
     {
-      "id": 51114459,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "hn_url": "https://news.ycombinator.com/item?id=51114459",
-      "score": 610,
-      "comments": 251,
-      "by": "fireflysentinel"
-    },
-    {
       "id": 51073518,
       "title": "Ttf.wtf – Lying with Ligatures",
       "url": "https://ttf.wtf/",
       "hn_url": "https://news.ycombinator.com/item?id=51073518",
-      "score": 29,
+      "score": 30,
       "comments": 14,
       "by": "beepp"
+    },
+    {
+      "id": 51114459,
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "hn_url": "https://news.ycombinator.com/item?id=51114459",
+      "score": 612,
+      "comments": 252,
+      "by": "fireflysentinel"
     },
     {
       "id": 51106419,
       "title": "Europe's Electricity, Live",
       "url": "https://380kv.eu/",
       "hn_url": "https://news.ycombinator.com/item?id=51106419",
-      "score": 772,
-      "comments": 347,
+      "score": 774,
+      "comments": 349,
       "by": "plurby"
     },
     {
@@ -88,7 +88,7 @@
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "hn_url": "https://news.ycombinator.com/item?id=51111927",
-      "score": 296,
+      "score": 297,
       "comments": 24,
       "by": "notfried"
     }

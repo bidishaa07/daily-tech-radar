@@ -4,8 +4,8 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 - **Latest issue:** [2026-12-30](archive/2026/2026-12-30.md)
 - **Days archived:** `10`
-- **New releases today:** `0`
-- **Last updated:** `2026-12-30 11:54 UTC`
+- **New releases today:** `1`
+- **Last updated:** `2026-12-30 19:35 UTC`
 
 ---
 
@@ -13,37 +13,37 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | 362 | 248 | [HN](https://news.ycombinator.com/item?id=51090202) |
-| 2 | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | 53 | 22 | [HN](https://news.ycombinator.com/item?id=51117176) |
-| 3 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | 1174 | 500 | [HN](https://news.ycombinator.com/item?id=51109070) |
-| 4 | [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) | 79 | 25 | [HN](https://news.ycombinator.com/item?id=51115843) |
-| 5 | [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | 139 | 55 | [HN](https://news.ycombinator.com/item?id=51115249) |
-| 6 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | 616 | 414 | [HN](https://news.ycombinator.com/item?id=51109767) |
-| 7 | [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/) | 30 | 15 | [HN](https://news.ycombinator.com/item?id=51073518) |
-| 8 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | 614 | 252 | [HN](https://news.ycombinator.com/item?id=51114459) |
-| 9 | [Europe's Electricity, Live](https://380kv.eu/) | 774 | 349 | [HN](https://news.ycombinator.com/item?id=51106419) |
-| 10 | [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | 297 | 24 | [HN](https://news.ycombinator.com/item?id=51111927) |
+| 1 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | 497 | 208 | [HN](https://news.ycombinator.com/item?id=51120999) |
+| 2 | [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | 322 | 52 | [HN](https://news.ycombinator.com/item?id=51120884) |
+| 3 | [Embracing USB-C](https://chuck.is/usb-c/) | 155 | 73 | [HN](https://news.ycombinator.com/item?id=51121362) |
+| 4 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | 957 | 663 | [HN](https://news.ycombinator.com/item?id=51090202) |
+| 5 | [SpaceX covertly used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) | 114 | 53 | [HN](https://news.ycombinator.com/item?id=51121955) |
+| 6 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | 147 | 49 | [HN](https://news.ycombinator.com/item?id=51120843) |
+| 7 | [Software Isn't Having a Comeback. Cybersecurity Is](https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/) | 65 | 50 | [HN](https://news.ycombinator.com/item?id=51121682) |
+| 8 | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | 325 | 195 | [HN](https://news.ycombinator.com/item?id=51117176) |
+| 9 | [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html) | 126 | 38 | [HN](https://news.ycombinator.com/item?id=51076195) |
+| 10 | [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color) | 147 | 39 | [HN](https://news.ycombinator.com/item?id=51118740) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 12,724 | 1,396 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,194 | 1,310 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 7,298 | 426 | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,212 | 391 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 3,099 | 357 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
-| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,891 | 184 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
-| 7 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 2,216 | 201 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
-| 8 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,130 | 56 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
-| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,105 | 134 | FTLC is a C and C++ compiler |
-| 10 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 1,989 | 367 | No description provided. |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 13,078 | 1,429 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,259 | 1,318 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 7,568 | 450 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,434 | 422 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 3,512 | 396 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
+| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 3,237 | 200 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 7 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 2,600 | 241 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 8 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 2,329 | 463 | No description provided. |
+| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,131 | 137 | FTLC is a C and C++ compiler |
+| 10 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,128 | 59 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
 
 ## Tracked Developer Tool Releases
 
 | Tool | Latest Version | Released | Status |
 |---|---|---|---|
-| [nodejs/node](https://github.com/nodejs/node) | [v27.0.0-alpha.0.5.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0) | 2026-12-23 | `Latest` |
+| [nodejs/node](https://github.com/nodejs/node) | [v27.0.0-alpha.0.6.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.6.0) | 2026-12-30 | `NEW` |
 | [rust-lang/rust](https://github.com/rust-lang/rust) | [1.101.0](https://github.com/rust-lang/rust/releases/tag/1.101.0) | 2026-12-24 | `Latest` |
 | [vercel/next.js](https://github.com/vercel/next.js) | [v16.5.3](https://github.com/vercel/next.js/releases/tag/v16.5.3) | 2026-12-17 | `Latest` |
 | [vitejs/vite](https://github.com/vitejs/vite) | [v8.4.6](https://github.com/vitejs/vite/releases/tag/v8.4.6) | 2026-12-24 | `Latest` |
@@ -59,7 +59,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | Date | HN Stories | Rising Repos | New Releases | Data |
 |---|---:|---:|---:|---|
-| [2026-12-30](archive/2026/2026-12-30.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-30.json) |
+| [2026-12-30](archive/2026/2026-12-30.md) | 10 | 10 | 1 | [JSON](data/2026/2026-12-30.json) |
 | [2026-12-29](archive/2026/2026-12-29.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-29.json) |
 | [2026-12-28](archive/2026/2026-12-28.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-28.json) |
 | [2026-12-27](archive/2026/2026-12-27.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-27.json) |

@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-30](archive/2026/2026-12-30.md)
 - **Days archived:** `10`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-30 02:42 UTC`
+- **Last updated:** `2026-12-30 11:50 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | 781 | 310 | [HN](https://news.ycombinator.com/item?id=51109070) |
-| 2 | [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) | 74 | 61 | [HN](https://news.ycombinator.com/item?id=51112813) |
-| 3 | [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | 139 | 7 | [HN](https://news.ycombinator.com/item?id=51111927) |
-| 4 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | 328 | 249 | [HN](https://news.ycombinator.com/item?id=51109767) |
-| 5 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | 1558 | 778 | [HN](https://news.ycombinator.com/item?id=51104011) |
-| 6 | [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) | 184 | 19 | [HN](https://news.ycombinator.com/item?id=51106581) |
-| 7 | [Europe's Electricity, Live](https://380kv.eu/) | 606 | 244 | [HN](https://news.ycombinator.com/item?id=51106419) |
-| 8 | [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) | 328 | 230 | [HN](https://news.ycombinator.com/item?id=51110905) |
-| 9 | [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) | 125 | 53 | [HN](https://news.ycombinator.com/item?id=51105149) |
-| 10 | [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) | 94 | 13 | [HN](https://news.ycombinator.com/item?id=51098506) |
+| 1 | [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | 355 | 242 | [HN](https://news.ycombinator.com/item?id=51090202) |
+| 2 | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | 51 | 20 | [HN](https://news.ycombinator.com/item?id=51117176) |
+| 3 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | 1171 | 500 | [HN](https://news.ycombinator.com/item?id=51109070) |
+| 4 | [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643) | 79 | 25 | [HN](https://news.ycombinator.com/item?id=51115843) |
+| 5 | [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) | 139 | 55 | [HN](https://news.ycombinator.com/item?id=51115249) |
+| 6 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | 615 | 414 | [HN](https://news.ycombinator.com/item?id=51109767) |
+| 7 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | 610 | 251 | [HN](https://news.ycombinator.com/item?id=51114459) |
+| 8 | [Ttf.wtf – Lying with Ligatures](https://ttf.wtf/) | 29 | 14 | [HN](https://news.ycombinator.com/item?id=51073518) |
+| 9 | [Europe's Electricity, Live](https://380kv.eu/) | 772 | 347 | [HN](https://news.ycombinator.com/item?id=51106419) |
+| 10 | [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | 296 | 24 | [HN](https://news.ycombinator.com/item?id=51111927) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 12,147 | 1,341 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,079 | 1,278 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 6,925 | 396 | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 4,993 | 374 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 5 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,498 | 162 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
-| 6 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 2,410 | 298 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
-| 7 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,084 | 46 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
-| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,062 | 131 | FTLC is a C and C++ compiler |
-| 9 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | JavaScript | 1,956 | 6 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, we… |
-| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | 1,655 | 301 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 12,719 | 1,395 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,194 | 1,310 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 7,295 | 426 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,211 | 390 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 5 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 3,091 | 355 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
+| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,888 | 184 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 7 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 2,210 | 201 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 8 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,130 | 56 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
+| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,104 | 134 | FTLC is a C and C++ compiler |
+| 10 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 1,984 | 367 | No description provided. |
 
 ## Tracked Developer Tool Releases
 

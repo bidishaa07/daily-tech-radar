@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 19:34 UTC",
+  "generated_at": "2026-12-30 19:35 UTC",
   "hacker_news": [
     {
       "id": 51120999,
@@ -99,80 +99,80 @@
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 12724,
-      "forks": 1396
+      "stars": 13078,
+      "forks": 1429
     },
     {
       "full_name": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go",
-      "stars": 8194,
-      "forks": 1310
+      "stars": 8259,
+      "forks": 1318
     },
     {
       "full_name": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 7298,
-      "forks": 426
+      "stars": 7568,
+      "forks": 450
     },
     {
       "full_name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 5212,
-      "forks": 391
+      "stars": 5434,
+      "forks": 422
     },
     {
       "full_name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "language": "C",
-      "stars": 3099,
-      "forks": 357
+      "language": "Rust",
+      "stars": 3512,
+      "forks": 396
     },
     {
       "full_name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stars": 2891,
-      "forks": 184
+      "stars": 3237,
+      "forks": 200
     },
     {
       "full_name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stars": 2216,
-      "forks": 201
-    },
-    {
-      "full_name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "language": "TypeScript",
-      "stars": 2130,
-      "forks": 56
-    },
-    {
-      "full_name": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "description": "FTLC is a C and C++ compiler",
-      "language": "C++",
-      "stars": 2105,
-      "forks": 134
+      "stars": 2600,
+      "forks": 241
     },
     {
       "full_name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "description": "No description provided.",
       "language": "Lean",
-      "stars": 1989,
-      "forks": 367
+      "stars": 2329,
+      "forks": 463
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stars": 2131,
+      "forks": 137
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2128,
+      "forks": 59
     }
   ],
   "releases": [

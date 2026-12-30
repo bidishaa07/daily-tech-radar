@@ -1,96 +1,96 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30 11:54 UTC",
+  "generated_at": "2026-12-30 19:34 UTC",
   "hacker_news": [
+    {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120999",
+      "score": 497,
+      "comments": 208,
+      "by": "frabjoused"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120884",
+      "score": 322,
+      "comments": 52,
+      "by": "jonathanhuang"
+    },
+    {
+      "id": 51121362,
+      "title": "Embracing USB-C",
+      "url": "https://chuck.is/usb-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121362",
+      "score": 155,
+      "comments": 73,
+      "by": "speckx"
+    },
     {
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": "https://news.ycombinator.com/item?id=51090202",
       "hn_url": "https://news.ycombinator.com/item?id=51090202",
-      "score": 362,
-      "comments": 248,
+      "score": 957,
+      "comments": 663,
       "by": "amarlearning"
+    },
+    {
+      "id": 51121955,
+      "title": "SpaceX covertly used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "score": 114,
+      "comments": 53,
+      "by": "mraniki"
+    },
+    {
+      "id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "score": 147,
+      "comments": 49,
+      "by": "idempotent_"
+    },
+    {
+      "id": 51121682,
+      "title": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "url": "https://money.bearblog.dev/software-isnt-having-a-comeback-cybersecurity-is/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121682",
+      "score": 65,
+      "comments": 50,
+      "by": "speckx"
     },
     {
       "id": 51117176,
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "hn_url": "https://news.ycombinator.com/item?id=51117176",
-      "score": 53,
-      "comments": 22,
+      "score": 325,
+      "comments": 195,
       "by": "hubraumhugo"
     },
     {
-      "id": 51109070,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "hn_url": "https://news.ycombinator.com/item?id=51109070",
-      "score": 1174,
-      "comments": 500,
-      "by": "MrFinch"
+      "id": 51076195,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51076195",
+      "score": 126,
+      "comments": 38,
+      "by": "mands"
     },
     {
-      "id": 51115843,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "hn_url": "https://news.ycombinator.com/item?id=51115843",
-      "score": 79,
-      "comments": 25,
-      "by": "matt_d"
-    },
-    {
-      "id": 51115249,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "hn_url": "https://news.ycombinator.com/item?id=51115249",
-      "score": 139,
-      "comments": 55,
-      "by": "piyh"
-    },
-    {
-      "id": 51109767,
-      "title": "Ask HN: Best short but information dense books?",
-      "url": "https://news.ycombinator.com/item?id=51109767",
-      "hn_url": "https://news.ycombinator.com/item?id=51109767",
-      "score": 616,
-      "comments": 414,
-      "by": "ex-aws-dude"
-    },
-    {
-      "id": 51073518,
-      "title": "Ttf.wtf – Lying with Ligatures",
-      "url": "https://ttf.wtf/",
-      "hn_url": "https://news.ycombinator.com/item?id=51073518",
-      "score": 30,
-      "comments": 15,
-      "by": "beepp"
-    },
-    {
-      "id": 51114459,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "hn_url": "https://news.ycombinator.com/item?id=51114459",
-      "score": 614,
-      "comments": 252,
-      "by": "fireflysentinel"
-    },
-    {
-      "id": 51106419,
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "hn_url": "https://news.ycombinator.com/item?id=51106419",
-      "score": 774,
-      "comments": 349,
-      "by": "plurby"
-    },
-    {
-      "id": 51111927,
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51111927",
-      "score": 297,
-      "comments": 24,
-      "by": "notfried"
+      "id": 51118740,
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "hn_url": "https://news.ycombinator.com/item?id=51118740",
+      "score": 147,
+      "comments": 39,
+      "by": "ryan-c"
     }
   ],
   "github_rising": [

@@ -99,7 +99,7 @@
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 12723,
+      "stars": 12724,
       "forks": 1396
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 7297,
+      "stars": 7298,
       "forks": 426
     },
     {
@@ -123,7 +123,7 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 5211,
+      "stars": 5212,
       "forks": 391
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stars": 2215,
+      "stars": 2216,
       "forks": 201
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://github.com/constantterm/gln",
       "description": "No description provided.",
       "language": "Lean",
-      "stars": 1987,
+      "stars": 1989,
       "forks": 367
     }
   ],

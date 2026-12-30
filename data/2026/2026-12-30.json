@@ -99,8 +99,8 @@
       "url": "https://github.com/fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
-      "stars": 12719,
-      "forks": 1395
+      "stars": 12723,
+      "forks": 1396
     },
     {
       "full_name": "yetone/alma",
@@ -115,7 +115,7 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 7295,
+      "stars": 7297,
       "forks": 426
     },
     {
@@ -124,22 +124,22 @@
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
       "stars": 5211,
-      "forks": 390
+      "forks": 391
     },
     {
       "full_name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "C",
-      "stars": 3091,
-      "forks": 355
+      "stars": 3099,
+      "forks": 357
     },
     {
       "full_name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stars": 2888,
+      "stars": 2891,
       "forks": 184
     },
     {
@@ -147,7 +147,7 @@
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stars": 2210,
+      "stars": 2215,
       "forks": 201
     },
     {
@@ -163,7 +163,7 @@
       "url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stars": 2104,
+      "stars": 2105,
       "forks": 134
     },
     {
@@ -171,7 +171,7 @@
       "url": "https://github.com/constantterm/gln",
       "description": "No description provided.",
       "language": "Lean",
-      "stars": 1984,
+      "stars": 1987,
       "forks": 367
     }
   ],

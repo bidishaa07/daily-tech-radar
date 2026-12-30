@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 02:42 UTC",
+  "hacker_news": [
+    {
+      "id": 51109070,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "hn_url": "https://news.ycombinator.com/item?id=51109070",
+      "score": 781,
+      "comments": 310,
+      "by": "MrFinch"
+    },
+    {
+      "id": 51112813,
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51112813",
+      "score": 74,
+      "comments": 61,
+      "by": "ykgoon"
+    },
+    {
+      "id": 51111927,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51111927",
+      "score": 139,
+      "comments": 7,
+      "by": "notfried"
+    },
+    {
+      "id": 51109767,
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "hn_url": "https://news.ycombinator.com/item?id=51109767",
+      "score": 328,
+      "comments": 249,
+      "by": "ex-aws-dude"
+    },
+    {
+      "id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "score": 1558,
+      "comments": 778,
+      "by": "acossta"
+    },
+    {
+      "id": 51106581,
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "hn_url": "https://news.ycombinator.com/item?id=51106581",
+      "score": 184,
+      "comments": 19,
+      "by": "giuliomagnifico"
+    },
+    {
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "hn_url": "https://news.ycombinator.com/item?id=51106419",
+      "score": 606,
+      "comments": 244,
+      "by": "plurby"
+    },
+    {
+      "id": 51110905,
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "hn_url": "https://news.ycombinator.com/item?id=51110905",
+      "score": 328,
+      "comments": 230,
+      "by": "chungusman"
+    },
+    {
+      "id": 51105149,
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "hn_url": "https://news.ycombinator.com/item?id=51105149",
+      "score": 125,
+      "comments": 53,
+      "by": "theanonymousone"
+    },
+    {
+      "id": 51098506,
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098506",
+      "score": 94,
+      "comments": 13,
+      "by": "titusblair"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

@@ -2,10 +2,10 @@
 
 An automated daily digest that curates top **Hacker News** stories, **rising GitHub repositories**, and **latest releases** from major developer tools into a searchable Markdown & JSON archive.
 
-- **Latest issue:** [2026-12-29](archive/2026/2026-12-29.md)
-- **Days archived:** `9`
+- **Latest issue:** [2026-12-30](archive/2026/2026-12-30.md)
+- **Days archived:** `10`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-29 21:14 UTC`
+- **Last updated:** `2026-12-30 02:42 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | 1310 | 688 | [HN](https://news.ycombinator.com/item?id=51104011) |
-| 2 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | 150 | 30 | [HN](https://news.ycombinator.com/item?id=51109070) |
-| 3 | [Europe's Electricity, Live](https://380kv.eu/) | 401 | 169 | [HN](https://news.ycombinator.com/item?id=51106419) |
-| 4 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | 358 | 95 | [HN](https://news.ycombinator.com/item?id=51105330) |
-| 5 | [Six Polls Say Americans Have Lost Confidence in Food Safety](https://www.marlerblog.com/case-news/six-polls-say-americans-have-lost-confidence-in-food-safety-project-2027-is-what-policymakers-can-do-about-it/) | 22 | 2 | [HN](https://news.ycombinator.com/item?id=51109633) |
-| 6 | [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) | 30 | 6 | [HN](https://news.ycombinator.com/item?id=51109304) |
-| 7 | [Opus 5.6 refuses to write Umber Finch](https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829) | 27 | 2 | [HN](https://news.ycombinator.com/item?id=51109563) |
-| 8 | [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) | 667 | 368 | [HN](https://news.ycombinator.com/item?id=51102198) |
-| 9 | [Anthropic: The Terrible, Horrible, No Good, Bad Company](https://osano.ai/words/anthropic-is-evil) | 423 | 180 | [HN](https://news.ycombinator.com/item?id=51107845) |
-| 10 | [We have forgotten that privacy is a means, not a goal [video]](https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal) | 48 | 11 | [HN](https://news.ycombinator.com/item?id=51108394) |
+| 1 | [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) | 781 | 310 | [HN](https://news.ycombinator.com/item?id=51109070) |
+| 2 | [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) | 74 | 61 | [HN](https://news.ycombinator.com/item?id=51112813) |
+| 3 | [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) | 139 | 7 | [HN](https://news.ycombinator.com/item?id=51111927) |
+| 4 | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | 328 | 249 | [HN](https://news.ycombinator.com/item?id=51109767) |
+| 5 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | 1558 | 778 | [HN](https://news.ycombinator.com/item?id=51104011) |
+| 6 | [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) | 184 | 19 | [HN](https://news.ycombinator.com/item?id=51106581) |
+| 7 | [Europe's Electricity, Live](https://380kv.eu/) | 606 | 244 | [HN](https://news.ycombinator.com/item?id=51106419) |
+| 8 | [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) | 328 | 230 | [HN](https://news.ycombinator.com/item?id=51110905) |
+| 9 | [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) | 125 | 53 | [HN](https://news.ycombinator.com/item?id=51105149) |
+| 10 | [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) | 94 | 13 | [HN](https://news.ycombinator.com/item?id=51098506) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 11,934 | 1,314 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,027 | 1,264 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 6,771 | 377 | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 4,888 | 366 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 5 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | JavaScript | 3,076 | 307 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,335 | 153 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
-| 7 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 2,107 | 263 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
-| 8 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,063 | 40 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
-| 9 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,048 | 129 | FTLC is a C and C++ compiler |
-| 10 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | JavaScript | 1,956 | 6 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, we… |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | 12,147 | 1,341 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 2 | [yetone/alma](https://github.com/yetone/alma) | Go | 8,079 | 1,278 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 6,925 | 396 | A code-first film studio written in Blood |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 4,993 | 374 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 5 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 2,498 | 162 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 6 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | 2,410 | 298 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
+| 7 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,084 | 46 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
+| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,062 | 131 | FTLC is a C and C++ compiler |
+| 9 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | JavaScript | 1,956 | 6 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, we… |
+| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | 1,655 | 301 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
 
 ## Tracked Developer Tool Releases
 
@@ -59,6 +59,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | Date | HN Stories | Rising Repos | New Releases | Data |
 |---|---:|---:|---:|---|
+| [2026-12-30](archive/2026/2026-12-30.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-30.json) |
 | [2026-12-29](archive/2026/2026-12-29.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-29.json) |
 | [2026-12-28](archive/2026/2026-12-28.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-28.json) |
 | [2026-12-27](archive/2026/2026-12-27.md) | 10 | 10 | 0 | [JSON](data/2026/2026-12-27.json) |

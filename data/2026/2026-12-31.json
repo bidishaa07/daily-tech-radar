@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 01:04 UTC",
+  "hacker_news": [
+    {
+      "id": 51125724,
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "hn_url": "https://news.ycombinator.com/item?id=51125724",
+      "score": 237,
+      "comments": 94,
+      "by": "jacobedawson"
+    },
+    {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120999",
+      "score": 884,
+      "comments": 445,
+      "by": "frabjoused"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51120884",
+      "score": 710,
+      "comments": 157,
+      "by": "jonathanhuang"
+    },
+    {
+      "id": 51125003,
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51125003",
+      "score": 122,
+      "comments": 59,
+      "by": "upofadown"
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51125212",
+      "score": 89,
+      "comments": 24,
+      "by": "nickdrozd"
+    },
+    {
+      "id": 51125868,
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "hn_url": "https://news.ycombinator.com/item?id=51125868",
+      "score": 44,
+      "comments": 16,
+      "by": "xena"
+    },
+    {
+      "id": 51121362,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121362",
+      "score": 298,
+      "comments": 184,
+      "by": "speckx"
+    },
+    {
+      "id": 51123718,
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51123718",
+      "score": 302,
+      "comments": 118,
+      "by": "speckx"
+    },
+    {
+      "id": 51120890,
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51120890",
+      "score": 88,
+      "comments": 22,
+      "by": "Tomte"
+    },
+    {
+      "id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "score": 384,
+      "comments": 124,
+      "by": "idempotent_"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

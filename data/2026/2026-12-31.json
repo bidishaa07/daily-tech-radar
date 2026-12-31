@@ -93,7 +93,88 @@
       "by": "idempotent_"
     }
   ],
-  "github_rising": [],
+  "github_rising": [
+    {
+      "full_name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "language": "C",
+      "stars": 7736,
+      "forks": 468
+    },
+    {
+      "full_name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "stars": 5536,
+      "forks": 436
+    },
+    {
+      "full_name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "Rust",
+      "stars": 3665,
+      "forks": 407
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "language": "C++",
+      "stars": 3369,
+      "forks": 214
+    },
+    {
+      "full_name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "language": "Kotlin",
+      "stars": 2694,
+      "forks": 249
+    },
+    {
+      "full_name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "description": "No description provided.",
+      "language": "Lean",
+      "stars": 2500,
+      "forks": 515
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "stars": 2151,
+      "forks": 143
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2126,
+      "forks": 59
+    },
+    {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "stars": 1944,
+      "forks": 192
+    },
+    {
+      "full_name": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
+      "stars": 1740,
+      "forks": 314
+    }
+  ],
   "releases": [],
   "errors": []
 }

@@ -99,79 +99,79 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "language": "C",
-      "stars": 8310,
-      "forks": 509
+      "stars": 8473,
+      "forks": 523
     },
     {
       "full_name": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript",
-      "stars": 5821,
-      "forks": 465
+      "stars": 5907,
+      "forks": 475
     },
     {
       "full_name": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "Rust",
-      "stars": 4275,
-      "forks": 472
+      "stars": 4357,
+      "forks": 476
     },
     {
       "full_name": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
-      "stars": 4135,
-      "forks": 288
+      "stars": 4285,
+      "forks": 306
     },
     {
       "full_name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python",
-      "stars": 3543,
-      "forks": 220
+      "stars": 3816,
+      "forks": 227
     },
     {
       "full_name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stars": 3195,
-      "forks": 298
+      "stars": 3250,
+      "forks": 304
     },
     {
       "full_name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "description": "No description provided.",
       "language": "Lean",
-      "stars": 2878,
-      "forks": 598
+      "stars": 2964,
+      "forks": 617
     },
     {
       "full_name": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "description": "FTLC is a C and C++ compiler",
       "language": "C++",
-      "stars": 2247,
-      "forks": 153
+      "stars": 2261,
+      "forks": 155
     },
     {
       "full_name": "andrew-babo/gflow4ai",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "language": "TypeScript",
-      "stars": 2153,
-      "forks": 65
+      "stars": 2157,
+      "forks": 66
     },
     {
       "full_name": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift",
-      "stars": 1822,
+      "stars": 1828,
       "forks": 325
     }
   ],

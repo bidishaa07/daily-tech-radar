@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2026-12-31](archive/2026/2026-12-31.md)
 - **Days archived:** `11`
 - **New releases today:** `0`
-- **Last updated:** `2026-12-31 09:28 UTC`
+- **Last updated:** `2026-12-31 17:55 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) | 576 | 357 | [HN](https://news.ycombinator.com/item?id=51125724) |
-| 2 | [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp/) | 171 | 49 | [HN](https://news.ycombinator.com/item?id=51129195) |
-| 3 | [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | 1137 | 525 | [HN](https://news.ycombinator.com/item?id=51120999) |
-| 4 | [Computer, Please](https://computerplease.dev/) | 198 | 60 | [HN](https://news.ycombinator.com/item?id=51127216) |
-| 5 | [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging) | 54 | 16 | [HN](https://news.ycombinator.com/item?id=51129875) |
-| 6 | [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) | 557 | 164 | [HN](https://news.ycombinator.com/item?id=51120843) |
-| 7 | [Down the USB-C rabbit hole](https://chuck.is/usb-c/) | 425 | 245 | [HN](https://news.ycombinator.com/item?id=51121362) |
-| 8 | [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html) | 164 | 71 | [HN](https://news.ycombinator.com/item?id=51116563) |
-| 9 | [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641) | 127 | 44 | [HN](https://news.ycombinator.com/item?id=51122603) |
-| 10 | [Where to find me (fasterthanlime leaves the Rust community)](https://fasterthanli.me/articles/where-to-find-me-2027) | 22 | 4 | [HN](https://news.ycombinator.com/item?id=51129979) |
+| 1 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 720 | 285 | [HN](https://news.ycombinator.com/item?id=51133672) |
+| 2 | [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) | 89 | 40 | [HN](https://news.ycombinator.com/item?id=51135759) |
+| 3 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 1164 | 405 | [HN](https://news.ycombinator.com/item?id=51130170) |
+| 4 | [Nimony 6.0.0 – The final evolution of Nim](https://nimony.org/version_6_0_0.html) | 52 | 4 | [HN](https://news.ycombinator.com/item?id=51135159) |
+| 5 | [Niri 26.12 Released](https://lwn.net/Articles/1117144/) | 102 | 48 | [HN](https://news.ycombinator.com/item?id=51133629) |
+| 6 | ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) | 134 | 86 | [HN](https://news.ycombinator.com/item?id=51132881) |
+| 7 | [Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/) | 63 | 36 | [HN](https://news.ycombinator.com/item?id=51103500) |
+| 8 | [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) | 182 | 31 | [HN](https://news.ycombinator.com/item?id=51131787) |
+| 9 | [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) | 487 | 177 | [HN](https://news.ycombinator.com/item?id=51130763) |
+| 10 | [9,502 programming languages in one self-reproducing loop](https://ghuntley.com/quine/) | 106 | 72 | [HN](https://news.ycombinator.com/item?id=51132740) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 7,989 | 490 | A code-first film studio written in Blood |
-| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,682 | 449 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
-| 3 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 4,025 | 443 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
-| 4 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 3,728 | 239 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
-| 5 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 3,002 | 208 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… |
-| 6 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 2,973 | 272 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
-| 7 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 2,688 | 560 | No description provided. |
-| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,201 | 148 | FTLC is a C and C++ compiler |
-| 9 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,139 | 63 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
-| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | 1,778 | 322 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
+| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | 8,310 | 509 | A code-first film studio written in Blood |
+| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | 5,821 | 465 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright… |
+| 3 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 4,275 | 472 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
+| 4 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 4,135 | 288 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 5 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 3,543 | 220 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… |
+| 6 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,195 | 298 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 7 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 2,878 | 598 | No description provided. |
+| 8 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | 2,247 | 153 | FTLC is a C and C++ compiler |
+| 9 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,153 | 65 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
+| 10 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | 1,822 | 325 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style. |
 
 ## Tracked Developer Tool Releases
 

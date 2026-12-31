@@ -1,96 +1,96 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 01:04 UTC",
+  "generated_at": "2026-12-31 09:28 UTC",
   "hacker_news": [
     {
       "id": 51125724,
-      "title": "NIST – Cryptographic Algorithm Transitions",
+      "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "hn_url": "https://news.ycombinator.com/item?id=51125724",
-      "score": 237,
-      "comments": 94,
+      "score": 576,
+      "comments": 357,
       "by": "jacobedawson"
+    },
+    {
+      "id": 51129195,
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "hn_url": "https://news.ycombinator.com/item?id=51129195",
+      "score": 171,
+      "comments": 49,
+      "by": "rzk"
     },
     {
       "id": 51120999,
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "hn_url": "https://news.ycombinator.com/item?id=51120999",
-      "score": 884,
-      "comments": 445,
+      "score": 1137,
+      "comments": 525,
       "by": "frabjoused"
     },
     {
-      "id": 51120884,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "hn_url": "https://news.ycombinator.com/item?id=51120884",
-      "score": 710,
-      "comments": 157,
-      "by": "jonathanhuang"
+      "id": 51127216,
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51127216",
+      "score": 198,
+      "comments": 60,
+      "by": "handfuloflight"
     },
     {
-      "id": 51125003,
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51125003",
-      "score": 122,
-      "comments": 59,
-      "by": "upofadown"
-    },
-    {
-      "id": 51125212,
-      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51125212",
-      "score": 89,
-      "comments": 24,
-      "by": "nickdrozd"
-    },
-    {
-      "id": 51125868,
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "hn_url": "https://news.ycombinator.com/item?id=51125868",
-      "score": 44,
+      "id": 51129875,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "hn_url": "https://news.ycombinator.com/item?id=51129875",
+      "score": 54,
       "comments": 16,
-      "by": "xena"
-    },
-    {
-      "id": 51121362,
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "hn_url": "https://news.ycombinator.com/item?id=51121362",
-      "score": 298,
-      "comments": 184,
-      "by": "speckx"
-    },
-    {
-      "id": 51123718,
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51123718",
-      "score": 302,
-      "comments": 118,
-      "by": "speckx"
-    },
-    {
-      "id": 51120890,
-      "title": "Vegetables are now half as nutritious than 60 years ago",
-      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51120890",
-      "score": 88,
-      "comments": 22,
-      "by": "Tomte"
+      "by": "Brajeshwar"
     },
     {
       "id": 51120843,
       "title": "Shrooms.md – recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
       "hn_url": "https://news.ycombinator.com/item?id=51120843",
-      "score": 384,
-      "comments": 124,
+      "score": 557,
+      "comments": 164,
       "by": "idempotent_"
+    },
+    {
+      "id": 51121362,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "hn_url": "https://news.ycombinator.com/item?id=51121362",
+      "score": 425,
+      "comments": 245,
+      "by": "speckx"
+    },
+    {
+      "id": 51116563,
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51116563",
+      "score": 164,
+      "comments": 71,
+      "by": "ndr"
+    },
+    {
+      "id": 51122603,
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "hn_url": "https://news.ycombinator.com/item?id=51122603",
+      "score": 127,
+      "comments": 44,
+      "by": "coloneltcb"
+    },
+    {
+      "id": 51129979,
+      "title": "Where to find me (fasterthanlime leaves the Rust community)",
+      "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51129979",
+      "score": 22,
+      "comments": 4,
+      "by": "mlex"
     }
   ],
   "github_rising": [

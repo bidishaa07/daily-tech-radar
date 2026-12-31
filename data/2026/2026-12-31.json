@@ -1,96 +1,96 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31 09:28 UTC",
+  "generated_at": "2026-12-31 17:55 UTC",
   "hacker_news": [
     {
-      "id": 51125724,
-      "title": "Cryptographic Algorithm Transitions",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "hn_url": "https://news.ycombinator.com/item?id=51125724",
-      "score": 576,
-      "comments": 357,
-      "by": "jacobedawson"
+      "id": 51133672,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "hn_url": "https://news.ycombinator.com/item?id=51133672",
+      "score": 720,
+      "comments": 285,
+      "by": "ff00rr"
     },
     {
-      "id": 51129195,
-      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "hn_url": "https://news.ycombinator.com/item?id=51129195",
-      "score": 171,
-      "comments": 49,
-      "by": "rzk"
+      "id": 51135759,
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "hn_url": "https://news.ycombinator.com/item?id=51135759",
+      "score": 89,
+      "comments": 40,
+      "by": "ajbt200128"
     },
     {
-      "id": 51120999,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "hn_url": "https://news.ycombinator.com/item?id=51120999",
-      "score": 1137,
-      "comments": 525,
-      "by": "frabjoused"
+      "id": 51130170,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51130170",
+      "score": 1164,
+      "comments": 405,
+      "by": "jacquesm"
     },
     {
-      "id": 51127216,
-      "title": "Computer, Please",
-      "url": "https://computerplease.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=51127216",
-      "score": 198,
-      "comments": 60,
-      "by": "handfuloflight"
+      "id": 51135159,
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51135159",
+      "score": 52,
+      "comments": 4,
+      "by": "SJMG"
     },
     {
-      "id": 51129875,
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "hn_url": "https://news.ycombinator.com/item?id=51129875",
-      "score": 54,
-      "comments": 16,
-      "by": "Brajeshwar"
-    },
-    {
-      "id": 51120843,
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "hn_url": "https://news.ycombinator.com/item?id=51120843",
-      "score": 557,
-      "comments": 164,
-      "by": "idempotent_"
-    },
-    {
-      "id": 51121362,
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "hn_url": "https://news.ycombinator.com/item?id=51121362",
-      "score": 425,
-      "comments": 245,
-      "by": "speckx"
-    },
-    {
-      "id": 51116563,
-      "title": "Why I love Julia",
-      "url": "https://blog.ofdisorder.de/blogs/006.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51116563",
-      "score": 164,
-      "comments": 71,
+      "id": 51133629,
+      "title": "Niri 26.12 Released",
+      "url": "https://lwn.net/Articles/1117144/",
+      "hn_url": "https://news.ycombinator.com/item?id=51133629",
+      "score": 102,
+      "comments": 48,
       "by": "ndr"
     },
     {
-      "id": 51122603,
-      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
-      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
-      "hn_url": "https://news.ycombinator.com/item?id=51122603",
-      "score": 127,
-      "comments": 44,
-      "by": "coloneltcb"
+      "id": 51132881,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "score": 134,
+      "comments": 86,
+      "by": "nwcs"
     },
     {
-      "id": 51129979,
-      "title": "Where to find me (fasterthanlime leaves the Rust community)",
-      "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
-      "hn_url": "https://news.ycombinator.com/item?id=51129979",
-      "score": 22,
-      "comments": 4,
-      "by": "mlex"
+      "id": 51103500,
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "hn_url": "https://news.ycombinator.com/item?id=51103500",
+      "score": 63,
+      "comments": 36,
+      "by": "bookofjoe"
+    },
+    {
+      "id": 51131787,
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51131787",
+      "score": 182,
+      "comments": 31,
+      "by": "mfrw"
+    },
+    {
+      "id": 51130763,
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "hn_url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 487,
+      "comments": 177,
+      "by": "pranshuchittora"
+    },
+    {
+      "id": 51132740,
+      "title": "9,502 programming languages in one self-reproducing loop",
+      "url": "https://ghuntley.com/quine/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132740",
+      "score": 106,
+      "comments": 72,
+      "by": "ghuntley"
     }
   ],
   "github_rising": [

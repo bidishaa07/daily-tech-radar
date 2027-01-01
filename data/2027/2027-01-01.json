@@ -1,96 +1,96 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01 06:57 UTC",
+  "generated_at": "2027-01-01 16:43 UTC",
   "hacker_news": [
+    {
+      "id": 51147543,
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "hn_url": "https://news.ycombinator.com/item?id=51147543",
+      "score": 150,
+      "comments": 53,
+      "by": "kordlessagain"
+    },
+    {
+      "id": 51146184,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146184",
+      "score": 450,
+      "comments": 96,
+      "by": "michalc"
+    },
+    {
+      "id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "hn_url": "https://news.ycombinator.com/item?id=51147905",
+      "score": 73,
+      "comments": 39,
+      "by": "tjansen"
+    },
+    {
+      "id": 51143884,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "hn_url": "https://news.ycombinator.com/item?id=51143884",
+      "score": 900,
+      "comments": 223,
+      "by": "aiunpacks"
+    },
+    {
+      "id": 51147592,
+      "title": "Public Domain Day 2027 in Literature",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51147592",
+      "score": 49,
+      "comments": 9,
+      "by": "contact9879"
+    },
     {
       "id": 51137492,
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
       "url": "https://thelastshelf.org/",
       "hn_url": "https://news.ycombinator.com/item?id=51137492",
-      "score": 243,
-      "comments": 45,
+      "score": 891,
+      "comments": 193,
       "by": "rzk"
     },
     {
-      "id": 51136885,
-      "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "url": "https://river.ai/river-1-base",
-      "hn_url": "https://news.ycombinator.com/item?id=51136885",
-      "score": 774,
-      "comments": 186,
-      "by": "jasondavies"
-    },
-    {
-      "id": 51139122,
-      "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
-      "hn_url": "https://news.ycombinator.com/item?id=51139122",
-      "score": 53,
-      "comments": 0,
-      "by": "momentmaker"
-    },
-    {
-      "id": 51136895,
-      "title": "Bliss lies on the other side of boredom",
-      "url": "https://www.henrikkarlsson.xyz/p/boredom",
-      "hn_url": "https://news.ycombinator.com/item?id=51136895",
-      "score": 56,
-      "comments": 4,
-      "by": "saikatsg"
-    },
-    {
-      "id": 51134890,
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "hn_url": "https://news.ycombinator.com/item?id=51134890",
-      "score": 814,
-      "comments": 601,
-      "by": "saaaaaam"
-    },
-    {
-      "id": 51143447,
-      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
-      "url": "https://henrygetz.github.io/PhotoBomb3D/",
-      "hn_url": "https://news.ycombinator.com/item?id=51143447",
-      "score": 12,
-      "comments": 0,
-      "by": "photofold3d"
-    },
-    {
-      "id": 51133319,
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "hn_url": "https://news.ycombinator.com/item?id=51133319",
-      "score": 60,
-      "comments": 22,
-      "by": "downbad_"
-    },
-    {
-      "id": 51142878,
-      "title": "The Joy of Kintsugi",
-      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
-      "hn_url": "https://news.ycombinator.com/item?id=51142878",
-      "score": 36,
-      "comments": 5,
-      "by": "Curiositry"
-    },
-    {
-      "id": 51137210,
-      "title": "Optimus Gen 3 plays soccer [video]",
-      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-      "hn_url": "https://news.ycombinator.com/item?id=51137210",
-      "score": 75,
-      "comments": 56,
-      "by": "holler"
-    },
-    {
-      "id": 51124141,
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k/",
-      "hn_url": "https://news.ycombinator.com/item?id=51124141",
-      "score": 22,
+      "id": 51148099,
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "hn_url": "https://news.ycombinator.com/item?id=51148099",
+      "score": 16,
       "comments": 3,
-      "by": "davecheney"
+      "by": "todsacerdoti"
+    },
+    {
+      "id": 51143406,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "hn_url": "https://news.ycombinator.com/item?id=51143406",
+      "score": 442,
+      "comments": 141,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51145835,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "hn_url": "https://news.ycombinator.com/item?id=51145835",
+      "score": 292,
+      "comments": 188,
+      "by": "azalemeth"
+    },
+    {
+      "id": 51144190,
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "hn_url": "https://news.ycombinator.com/item?id=51144190",
+      "score": 241,
+      "comments": 80,
+      "by": "felineflock"
     }
   ],
   "github_rising": [

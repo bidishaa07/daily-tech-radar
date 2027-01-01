@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 06:57 UTC",
+  "hacker_news": [
+    {
+      "id": 51137492,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=51137492",
+      "score": 243,
+      "comments": 45,
+      "by": "rzk"
+    },
+    {
+      "id": 51136885,
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "hn_url": "https://news.ycombinator.com/item?id=51136885",
+      "score": 774,
+      "comments": 186,
+      "by": "jasondavies"
+    },
+    {
+      "id": 51139122,
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "hn_url": "https://news.ycombinator.com/item?id=51139122",
+      "score": 53,
+      "comments": 0,
+      "by": "momentmaker"
+    },
+    {
+      "id": 51136895,
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "hn_url": "https://news.ycombinator.com/item?id=51136895",
+      "score": 56,
+      "comments": 4,
+      "by": "saikatsg"
+    },
+    {
+      "id": 51134890,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "hn_url": "https://news.ycombinator.com/item?id=51134890",
+      "score": 814,
+      "comments": 601,
+      "by": "saaaaaam"
+    },
+    {
+      "id": 51143447,
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "hn_url": "https://news.ycombinator.com/item?id=51143447",
+      "score": 12,
+      "comments": 0,
+      "by": "photofold3d"
+    },
+    {
+      "id": 51133319,
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "hn_url": "https://news.ycombinator.com/item?id=51133319",
+      "score": 60,
+      "comments": 22,
+      "by": "downbad_"
+    },
+    {
+      "id": 51142878,
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "hn_url": "https://news.ycombinator.com/item?id=51142878",
+      "score": 36,
+      "comments": 5,
+      "by": "Curiositry"
+    },
+    {
+      "id": 51137210,
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "hn_url": "https://news.ycombinator.com/item?id=51137210",
+      "score": 75,
+      "comments": 56,
+      "by": "holler"
+    },
+    {
+      "id": 51124141,
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "hn_url": "https://news.ycombinator.com/item?id=51124141",
+      "score": 22,
+      "comments": 3,
+      "by": "davecheney"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}

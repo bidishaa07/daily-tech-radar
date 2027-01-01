@@ -5,7 +5,7 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 - **Latest issue:** [2027-01-01](archive/2027/2027-01-01.md)
 - **Days archived:** `12`
 - **New releases today:** `0`
-- **Last updated:** `2027-01-01 06:57 UTC`
+- **Last updated:** `2027-01-01 16:43 UTC`
 
 ---
 
@@ -13,31 +13,31 @@ An automated daily digest that curates top **Hacker News** stories, **rising Git
 
 | # | Story | Points | Comments | Discussion |
 |---:|---|---:|---:|---|
-| 1 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) | 243 | 45 | [HN](https://news.ycombinator.com/item?id=51137492) |
-| 2 | [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) | 774 | 186 | [HN](https://news.ycombinator.com/item?id=51136885) |
-| 3 | [Squid reveal a different evolutionary route to complex nervous systems](https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/) | 53 | 0 | [HN](https://news.ycombinator.com/item?id=51139122) |
-| 4 | [Bliss lies on the other side of boredom](https://www.henrikkarlsson.xyz/p/boredom) | 56 | 4 | [HN](https://news.ycombinator.com/item?id=51136895) |
-| 5 | [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 814 | 601 | [HN](https://news.ycombinator.com/item?id=51134890) |
-| 6 | [Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube](https://henrygetz.github.io/PhotoBomb3D/) | 12 | 0 | [HN](https://news.ycombinator.com/item?id=51143447) |
-| 7 | [Brain scans show children with ADHD fall into 2 opposite neurological profiles](https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles) | 60 | 22 | [HN](https://news.ycombinator.com/item?id=51133319) |
-| 8 | [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/) | 36 | 5 | [HN](https://news.ycombinator.com/item?id=51142878) |
-| 9 | [Optimus Gen 3 plays soccer [video]](https://www.youtube.com/watch?v=QdqXwaX1sqg) | 75 | 56 | [HN](https://news.ycombinator.com/item?id=51137210) |
-| 10 | [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/) | 22 | 3 | [HN](https://news.ycombinator.com/item?id=51124141) |
+| 1 | [Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) | 150 | 53 | [HN](https://news.ycombinator.com/item?id=51147543) |
+| 2 | [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/) | 450 | 96 | [HN](https://news.ycombinator.com/item?id=51146184) |
+| 3 | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | 73 | 39 | [HN](https://news.ycombinator.com/item?id=51147905) |
+| 4 | [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902) | 900 | 223 | [HN](https://news.ycombinator.com/item?id=51143884) |
+| 5 | [Public Domain Day 2027 in Literature](https://standardebooks.org/blog/public-domain-day-2027) | 49 | 9 | [HN](https://news.ycombinator.com/item?id=51147592) |
+| 6 | [The Last Shelf – A Project to Decentralize Anna's Archive](https://thelastshelf.org/) | 891 | 193 | [HN](https://news.ycombinator.com/item?id=51137492) |
+| 7 | [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad) | 16 | 3 | [HN](https://news.ycombinator.com/item?id=51148099) |
+| 8 | [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/) | 442 | 141 | [HN](https://news.ycombinator.com/item?id=51143406) |
+| 9 | [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) | 292 | 188 | [HN](https://news.ycombinator.com/item?id=51145835) |
+| 10 | [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home) | 241 | 80 | [HN](https://news.ycombinator.com/item?id=51144190) |
 
 ## Rising GitHub Repositories (Last 7 Days)
 
 | # | Repository | Language | Stars | Forks | Description |
 |---:|---|---|---:|---:|---|
-| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 4,624 | 493 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
-| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 4,586 | 339 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
-| 3 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 4,261 | 234 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… |
-| 4 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,403 | 318 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
-| 5 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 3,033 | 625 | No description provided. |
-| 6 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,161 | 68 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
-| 7 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | 1,768 | 172 | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python |
-| 8 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | JavaScript | 1,522 | 206 | Endless honeypot maze for AI attack agents |
-| 9 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | TypeScript | 1,374 | 154 | An anime character built from code in Clay Engine |
-| 10 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | C++ | 1,345 | 79 | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No… |
+| 1 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Rust | 5,118 | 531 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without… |
+| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | 5,023 | 367 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit… |
+| 3 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | 4,987 | 258 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any ga… |
+| 4 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | 3,578 | 329 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 5 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | 3,104 | 642 | No description provided. |
+| 6 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | 2,326 | 218 | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python |
+| 7 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | 2,170 | 68 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Curso… |
+| 8 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | JavaScript | 1,951 | 264 | Endless honeypot maze for AI attack agents |
+| 9 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | Unknown | 1,805 | 102 | A design tool in your browser. Layout, photo editing, live shaders, and code on one canva… |
+| 10 | [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | C++ | 1,439 | 90 | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No… |
 
 ## Tracked Developer Tool Releases
 

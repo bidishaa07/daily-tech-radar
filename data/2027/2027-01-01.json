@@ -99,80 +99,80 @@
       "url": "https://github.com/zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "language": "Rust",
-      "stars": 5118,
-      "forks": 531
-    },
-    {
-      "full_name": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "language": "C++",
-      "stars": 5023,
-      "forks": 367
+      "stars": 5317,
+      "forks": 549
     },
     {
       "full_name": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python",
-      "stars": 4987,
-      "forks": 258
+      "stars": 5229,
+      "forks": 269
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "language": "C++",
+      "stars": 5207,
+      "forks": 388
     },
     {
       "full_name": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
-      "stars": 3578,
-      "forks": 329
+      "stars": 3628,
+      "forks": 333
     },
     {
       "full_name": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
       "description": "No description provided.",
       "language": "Lean",
-      "stars": 3104,
-      "forks": 642
+      "stars": 3140,
+      "forks": 656
     },
     {
       "full_name": "mino-minomushi/NatuPy",
       "url": "https://github.com/mino-minomushi/NatuPy",
       "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
       "language": "Python",
-      "stars": 2326,
-      "forks": 218
-    },
-    {
-      "full_name": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "language": "TypeScript",
-      "stars": 2170,
-      "forks": 68
+      "stars": 2471,
+      "forks": 233
     },
     {
       "full_name": "colombo-77/Trapman",
       "url": "https://github.com/colombo-77/Trapman",
       "description": "Endless honeypot maze for AI attack agents",
       "language": "JavaScript",
-      "stars": 1951,
-      "forks": 264
+      "stars": 2362,
+      "forks": 324
+    },
+    {
+      "full_name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "language": "TypeScript",
+      "stars": 2172,
+      "forks": 69
     },
     {
       "full_name": "anomalyco/bleed",
       "url": "https://github.com/anomalyco/bleed",
       "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "language": "Unknown",
-      "stars": 1805,
-      "forks": 102
+      "stars": 2073,
+      "forks": 116
     },
     {
       "full_name": "WindySha/WinDroid",
       "url": "https://github.com/WindySha/WinDroid",
       "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "language": "C++",
-      "stars": 1439,
-      "forks": 90
+      "stars": 1476,
+      "forks": 94
     }
   ],
   "releases": [

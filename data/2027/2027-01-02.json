@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 06:22 UTC",
+  "hacker_news": [
+    {
+      "id": 51155532,
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51155532",
+      "score": 313,
+      "comments": 51,
+      "by": "loganfrederick"
+    },
+    {
+      "id": 51156201,
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "hn_url": "https://news.ycombinator.com/item?id=51156201",
+      "score": 71,
+      "comments": 19,
+      "by": "virgilvox"
+    },
+    {
+      "id": 51147014,
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "hn_url": "https://news.ycombinator.com/item?id=51147014",
+      "score": 446,
+      "comments": 409,
+      "by": "newswangerd"
+    },
+    {
+      "id": 51154827,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "hn_url": "https://news.ycombinator.com/item?id=51154827",
+      "score": 156,
+      "comments": 76,
+      "by": "simonw"
+    },
+    {
+      "id": 51148915,
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "hn_url": "https://news.ycombinator.com/item?id=51148915",
+      "score": 760,
+      "comments": 243,
+      "by": "lasajar"
+    },
+    {
+      "id": 51156396,
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=51156396",
+      "score": 19,
+      "comments": 5,
+      "by": "Jimmc414"
+    },
+    {
+      "id": 51122560,
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "hn_url": "https://news.ycombinator.com/item?id=51122560",
+      "score": 26,
+      "comments": 9,
+      "by": "_____k"
+    },
+    {
+      "id": 51092557,
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "hn_url": "https://news.ycombinator.com/item?id=51092557",
+      "score": 202,
+      "comments": 52,
+      "by": "wondersky"
+    },
+    {
+      "id": 51146566,
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=51146566",
+      "score": 210,
+      "comments": 101,
+      "by": "mattgodbolt"
+    },
+    {
+      "id": 51151577,
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "hn_url": "https://news.ycombinator.com/item?id=51151577",
+      "score": 204,
+      "comments": 67,
+      "by": "ChrisArchitect"
+    }
+  ],
+  "github_rising": [],
+  "releases": [],
+  "errors": []
+}
